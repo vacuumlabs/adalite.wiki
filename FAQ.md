@@ -9,7 +9,7 @@ The official Cardano team did not review this code and is not responsible for an
 ***
 
 ##### <a id="Cardano">What is Cardano / ADA ? </a>
-Cardano is the cryptocurrency of the future available now [project webpage](https://www.cardano.org/en/home/).
+Cardano is the cryptocurrency of the future available now, see [project webpage](https://www.cardano.org/en/home/).
 
 ##### <a id="restore">I have forgotten or lost my mnemonic (passphrase)</a>
 Cardanolite does not really store your funds permanently - each time you interact with it, you have to insert the mnemonic - the 12-words long root password to your account. If you lose it, we cannot help you restore the funds.
