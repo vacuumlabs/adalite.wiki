@@ -5,7 +5,7 @@ The official Cardano team did not review this code and is not responsible for an
 - [What is Cardano / ADA ?](#Cardano)
 - [I have forgotten or lost my mnemonic (passphrase)](#restore)
 - [Can I change / disable the mnemonic (passphrase) for my wallet?](#change_pwd)
-- [Is Cardanolite compatible wit Daedalus?](#daedalus)
+- [Is Cardanolite compatible with Daedalus (Cardano official client)?](#daedalus)
 ***
 
 ##### <a id="Cardano">What is Cardano / ADA ? </a>
@@ -17,5 +17,5 @@ Cardanolite does not really store your funds permanently - each time you interac
 ##### <a id="change_pwd">Can I change / disable the mnemonic (passphrase) for my wallet?</a>
 **No**, the wallet is associated with a mnemonic. If you worry, that you mnemonic may leaked, create a new wallet and transfer your funds there. Anyone with leaked mnemonic can operate with your funds.
 
-##### <a id="daedalus">Is Cardanolite compatible wit Daedalus?</a>
+##### <a id="daedalus">Is Cardanolite compatible with Daedalus?</a>
 You can load cardanolite wallet in Daedalus. But by any active usage in Daedalus, you may lose the back compatibility with Cardanolite.
