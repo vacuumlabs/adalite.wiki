@@ -18,4 +18,4 @@ Cardanolite does not really store your funds permanently - each time you interac
 **No**, the wallet is associated with a mnemonic. If you worry, that you mnemonic may leaked, create a new wallet and transfer your funds there. Anyone with leaked mnemonic can operate with your funds.
 
 ##### <a id="daedalus">Is Cardanolite compatible wit Daedalus?</a>
-You can load cardanolite wallet in Daedalus. But by any active usage in Daedalus, you may lose the compatibility.  
+You can load cardanolite wallet in Daedalus. But by any active usage in Daedalus, you may lose the back compatibility with Cardanolite.
