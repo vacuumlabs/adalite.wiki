@@ -56,4 +56,4 @@ Cardanolite does not really store your funds permanently - each time you interac
 **No**, since Daedalus use a different address generation algorithm, you will see only a part (if any) of your addresses and funds from Daedalus account.
 
 ##### <a id="#daedalus-export">Can I use my CardanoLite wallet in Daedalus?</a>
-**Yes**! You can decide any time to open CardanoLite wallet in [Daedalus](https://daedaluswallet.io/) official wallet app. **But** beware, that **any active usage (sending funds) from Daedalus may break the back compatibility** and you won't be able to use your wallet with CardanoLite anymore (you won't see  your addresses (and cassociated funds) generated randomly by Daedalus).
+**Yes**! You can decide any time to open CardanoLite wallet in [Daedalus](https://daedaluswallet.io/) official wallet app. **But** beware, that **any active usage (sending funds) from Daedalus may break the back compatibility** and you won't be able to use your wallet with CardanoLite anymore (you won't see your addresses (and associated funds) generated randomly by Daedalus)!
