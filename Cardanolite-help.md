@@ -7,11 +7,12 @@ Create a new wallet<br>
 Access an existing wallet<br>
 &nbsp;-&nbsp;[How can I access my CardanoLite wallet?](#open)<br>
 &nbsp;-&nbsp;[Can I open my Daedalus wallet in CardanoLite?](#daedalus-in)<br>
-&nbsp;-&nbsp;[How to use hardware wallets (Trezor, (Nano)Ledger, MetaMask)?](#hw-wallets)<br>
+&nbsp;-&nbsp;[How to use hardware wallets (Trezor, Ledger, MetaMask)?](#hw-wallets)<br>
 &nbsp;-&nbsp;[Where is my balance?](#balance)<br>
 Send ADA<br> 
 &nbsp;-&nbsp;[How to send funds](#send)<br>
 &nbsp;-&nbsp;[What is that fee?](#fee)<br>
+&nbsp;-&nbsp;[What is the smallest and the biggest amount I can send?](#amount)<br>
 &nbsp;-&nbsp;[Why can't I send all my funds?](#net-amount)<br>
 &nbsp;-&nbsp;[Send successful, but balance not actual](#send-delay)<br>
 Receive ADA<br>
@@ -22,6 +23,7 @@ Receive ADA<br>
 
 ### Privacy and security
 You are fully responsible for keeping your credentials sefe!<br>
+&nbsp;-&nbsp;[Where does my private data go?](#data-security)<br>
 &nbsp;-&nbsp;[What is that `mnemonic`](#mnemonic)<br>
 &nbsp;-&nbsp;[I have forgotten or lost my mnemonic](#lost-mnemonic)<br>
 &nbsp;-&nbsp;[How to keep my wallet safe?](#keep-safe)<br>
@@ -48,6 +50,14 @@ Just enter your [mnemonic](#mnemonic)(passphrase) in the login form and click `G
 For now, we support access by a [mnemonic](#mnemonic). Support for encrypted json file and [hardware wallets](#hw-wallet) [Trezor model T](https://trezor.io/) is in progress.
 
 ##### <a id="hw-wallets">How to use hardware wallets?</a>
+
+##### <a id="balance">How to use hardware wallets?</a>
+The best security for your private key / passphrase is to store it where no one get get it from. A hardware wallet - vault e.g. [Trezor](https://trezor.io/) or [Ledger](https://www.ledgerwallet.com/) is a good example. The public key never leaves the device, but still can sign transactions. Metamask is software (browser extension)  vault for ethereum only.  
+  
+CardanoLite support for [Trezor model T](https://trezor.io/) is in progress.
+
+##### <a id="balance">Where is my balance?</a>
+You can see you account balance on `Dashboard` after you load a wallet and any time in upper navigation menu.
  
 ##### <a id="lost-mnemonic">I have forgotten or lost my mnemonic</a>
 Cardanolite does not really store your funds permanently - each time you interact with it, you have to insert the mnemonic - the 12-words long root password to your account. If you lose it, we cannot help you restore the funds.
