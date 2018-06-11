@@ -7,7 +7,7 @@ Create a new wallet<br>
 Access an existing wallet<br>
 &nbsp;-&nbsp;[How can I access my CardanoLite wallet?](#open)<br>
 &nbsp;-&nbsp;[Can I open my Daedalus wallet in CardanoLite?](#daedalus-in)<br>
-&nbsp;-&nbsp;[How to use hardware wallets (Trezor, Ledger, MetaMask)?](#hw-wallets)<br>
+&nbsp;-&nbsp;[How to use hardware wallets (Trezor, Ledger, MetaMask)?](#hw-walles)<br>
 &nbsp;-&nbsp;[Where is my balance?](#balance)<br>
 Send ADA<br> 
 &nbsp;-&nbsp;[How to send funds](#send)<br>
@@ -16,10 +16,12 @@ Send ADA<br>
 &nbsp;-&nbsp;[Why can't I send all my funds?](#net-amount)<br>
 &nbsp;-&nbsp;[It says Transaction successful, but the balance didn't change.](#send-delay)<br>
 Receive ADA<br>
-&nbsp;-&nbsp;[What used and unused addresses?](#un-used-addresses)<br>
+&nbsp;-&nbsp;[How do I get some ADA?](#get-ada)<br>
+&nbsp;-&nbsp;[What does used and unused addresses mean?](#un-used-addresses)<br>
 &nbsp;-&nbsp;[Can I use `Already Used Addresses` to receive funds?](#used-addresses)<br>
 &nbsp;-&nbsp;[Cannot see the funds that should have already arrived?](#send-delay)<br>
-&nbsp;-&nbsp;[Refreshing](#refresh)<br>
+Refresh<br>
+&nbsp;-&nbsp;[Bance and history seems outdated even after I've pressed 'refresh`.](#send-delay)<br>
 
 ### Privacy and security
 You are fully responsible for keeping your credentials sefe!<br>
@@ -49,7 +51,7 @@ Just enter your [mnemonic](#mnemonic)(passphrase) in the login form and click `G
 
 For now, we support access by a [mnemonic](#mnemonic). Support for encrypted json file and [hardware wallets](#hw-wallet) [Trezor model T](https://trezor.io/) is in progress.
 
-##### <a id="balance">How to use hardware wallets?</a>
+##### <a id="hw-wallet">How to use hardware wallets?</a>
 Computers might be vulnerable to attacks on program and operating system level. Thus the best security for your private key / passphrase is to store it where no one can steal it from. Special hardware wallet - vault e.g. [Trezor](https://trezor.io/) or [Ledger](https://www.ledgerwallet.com/) is better, because public key never leaves the device, but still can sign transactions. Metamask is software (browser extension) vault for Ethereum only, thus it won't work with Cardano.  
   
 CardanoLite support for [Trezor model T](https://trezor.io/) is in progress.
@@ -79,6 +81,22 @@ The upper bound is, that the total of a net transaction amount plus [fee](#fee) 
 
 ##### <a id="send-delay">It says Transaction successful, but the balance didn't change.</a>
 You might not see the transaction history and balance updated immediately. Do not worry, balance and history shows public [Cardano blockchain explorer](https://cardanoexplorer.com/) API data, which might be delayed for a minute.
+
+##### <a id="get-ada">Wow do I get some ADA?</a>
+
+##### <a id="un-used-addresses">What does used and unused addresses mean?</a>
+You can see your addresses to receive funds, when you navigate to `Receive` in the upper menu. 
+
+hla obrazok 1 <img src="https://github.com/vacuumlabs/cardano/raw/master/public_wallet_app/assets/copy.png"  alt="copy icon" style="height:1rem;"> 
+ba veru aj druhy
+<img alt="link to CardanoExplorer" style="height:1rem;" src="https://github.com/vacuumlabs/cardano/raw/master/public_wallet_app/assets/link.png"> 
+
+
+##### <a id="used-addresses">Can I use `Already Used Addresses` to receive funds?</a>
+
+
+##### <a id="send-delay">Cannot see the funds that should have already arrived?</a>
+
 
 ##### <a id="lost-mnemonic">I have forgotten or lost my mnemonic</a>
 Cardanolite does not really store your funds permanently - each time you interact with it, you have to insert the [mnemonic](#mnemonic) - the root password to your account. If you lose it, we cannot help you to restore the funds.
