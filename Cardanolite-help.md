@@ -27,8 +27,8 @@ Refresh<br>
 You are fully responsible for keeping your credentials sefe!<br>
 &nbsp;-&nbsp;[Where does my private data go?](#data-security)<br>
 &nbsp;-&nbsp;[What is that `mnemonic`](#mnemonic)<br>
-&nbsp;-&nbsp;[I have forgotten or lost my mnemonic](#lost-mnemonic)<br>
 &nbsp;-&nbsp;[How to keep my wallet safe?](#keep-safe)<br>
+&nbsp;-&nbsp;[I have forgotten or lost my mnemonic](#lost-mnemonic)<br>
 
 ### Daedalus compatibility
 &nbsp;-&nbsp;[Can I use my Daedalus wallet in CardanoLite?](#daedalus-in)<br>
@@ -94,7 +94,22 @@ and a link to Cardano blockchain explorer <img alt="link to CardanoExplorer" hei
 It is preferred to use new addresses for receiving funds for enhanced privacy, because sender can see the history of transactions associated with an address. Even though already used addresses work as well.  
 
 ##### <a id="used-addresses">Can I use `Already Used Addresses` to receive funds?</a>
-**Yes**, it will work fine. But it is preferred to use new addresses for receiving funds for enhanced privacy, because sender can see the history of transactions associated with an address.
+**Yes**, it will work fine. Using new addresses for receiving funds increases your privacy, because sender can see the history of transactions associated with an address.
+
+##### <a id="data-security"What happens to my sensitive data?</a>
+When you open a wallet in CardanoLite, a wallet is created in your browser and stays there until you log out. No sensitive data are send anywhere out. We cannot see them either. All the data about adrresees balances and  transaction history are fetched from public [Cardano blockchain explorer](https://cardanoexplorer.com/) API (we use our own forked instance). The transactions are constructed and signed inside your browser (CardanoLite support for [Trezor model T](https://trezor.io/) is in progress) and signed transaction (not sensitive) is submitted into blockchain via tcp requests proxy. We may log your ip for visits statistics. 
+
+##### <a id="mnemonic">What is that `mnemonic`?</a>
+Mnemonic is a passphrase to access a wallet. e.g. `civil void tool perfect avocado sweet immense fluid arrow aerobic boil flash`
+
+We use the same compatible mnemonics as the [Dealus](https://daedaluswallet.io/) official Cardano client - 12 words form [this wordlist](https://github.com/vacuumlabs/cardano/raw/master/wallet/valid-words.en.js), according to [BIP 39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki) standard.
+
+##### <a id="keep-safe">How to keep my wallet safe?</a>
+- Beware of phishing - bookmark your crypto related sites, then use those bookmarks and only those. Do not trust links in e-mail, private messages etc. and never ever fill your sensitive there. 
+- Do not send your credentials via e-mail. 
+- Do not store it as plaintext anywhere on your device. You may hand write the mnemonic on paper and keep it safe (paper cannot be hacked from network).
+- Get yourself a hardware wallet. We are working on [Trezor](https://trezor.io/) support right now.
+- Double check addresses when sending funds. Submitted transactions cannot be reverted. 
 
 ##### <a id="lost-mnemonic">I have forgotten or lost my mnemonic</a>
 Cardanolite does not really store your funds permanently - each time you interact with it, you have to insert the [mnemonic](#mnemonic) - the root password to your account. If you lose it, we cannot help you to restore the funds.
