@@ -11,7 +11,7 @@ Access an existing wallet<br>
 &nbsp;-&nbsp;[Where is my balance?](#balance)<br>
 Send ADA<br> 
 &nbsp;-&nbsp;[How to send funds](#send)<br>
-&nbsp;-&nbsp;[What is that fee?](#fee)<br>
+&nbsp;-&nbsp;[What is that transaction fee?](#fee)<br>
 &nbsp;-&nbsp;[What is the smallest and the biggest amount I can send?](#amount)<br>
 &nbsp;-&nbsp;[Why can't I send all my funds?](#net-amount)<br>
 &nbsp;-&nbsp;[Send successful, but balance not actual](#send-delay)<br>
@@ -49,18 +49,26 @@ Just enter your [mnemonic](#mnemonic)(passphrase) in the login form and click `G
 
 For now, we support access by a [mnemonic](#mnemonic). Support for encrypted json file and [hardware wallets](#hw-wallet) [Trezor model T](https://trezor.io/) is in progress.
 
-##### <a id="hw-wallets">How to use hardware wallets?</a>
-
 ##### <a id="balance">How to use hardware wallets?</a>
-The best security for your private key / passphrase is to store it where no one get get it from. A hardware wallet - vault e.g. [Trezor](https://trezor.io/) or [Ledger](https://www.ledgerwallet.com/) is a good example. The public key never leaves the device, but still can sign transactions. Metamask is software (browser extension)  vault for ethereum only.  
+Computers might be vulnerable to attacks on program and operating system level. Thus the best security for your private key / passphrase is to store it where no one can steal it from. Special hardware wallet - vault e.g. [Trezor](https://trezor.io/) or [Ledger](https://www.ledgerwallet.com/) is better, because public key never leaves the device, but still can sign transactions. Metamask is software (browser extension) vault for Ethereum only, thus it won't work with Cardano.  
   
 CardanoLite support for [Trezor model T](https://trezor.io/) is in progress.
 
 ##### <a id="balance">Where is my balance?</a>
 You can see you account balance on `Dashboard` after you load a wallet and any time in upper navigation menu.
+
+##### <a id="send">How to send funds with CardanoLite</a>
+To send ADA just navigate to the `Send` in the upper navigation menu. Enter the `address`, where you want to send the funds e.g. `DdzFFzCqrhsvk6CSvgbH3fq9jvhUy3ifakcu58H4nEba9S1SvtuE7GyZ6vD1esT8hCCGQ9EqfL6SggryPmSCmMjELXKA1Qx1BySxqwy4`,  check it twice, because transactions cannot be reverted. Fill in the net amount the receiver will get, CardanoLite will show you the associated [fee](#fee) and click on the `Submit` button. You will be prompted to review transaction details again and confirm transaction. 
+
+Transaction processing can take up to one minute. When the transaction is successfully submitted into Cardano blockchain, you'll get green notification. Still you might not see the transaction history and balance updated immediately. Do not worry, balance and history shows public [Cardano blockchain explorer](https://cardanoexplorer.com/) API data, which might be delayed for a minute.
+
+##### <a id="#fee">What is the that transaction fee?</a>
+Each transaction in the Cardano [costs a fee due to the Cardano protocol](https://cardanodocs.com/cardano/transaction-fees/). We do not charge you anything more. The fee is calculated automatically for given address and amount, and it consists of fixed and variable part, that depends on transaction "text" length. You can see it on the right side of the form. 
+
+The sum of the net transaction amount and the fee is the `total`, that cannot exceed your balance.
  
 ##### <a id="lost-mnemonic">I have forgotten or lost my mnemonic</a>
-Cardanolite does not really store your funds permanently - each time you interact with it, you have to insert the mnemonic - the 12-words long root password to your account. If you lose it, we cannot help you restore the funds.
+Cardanolite does not really store your funds permanently - each time you interact with it, you have to insert the [mnemonic](#mnemonic) - the root password to your account. If you lose it, we cannot help you to restore the funds.
 
 ##### <a id="daedalus-in">Can I use my Daedalus wallet in CardanoLite?</a>
 **No**, since Daedalus use a different address generation algorithm, you will see only a part (if any) of your addresses and funds from Daedalus account.
