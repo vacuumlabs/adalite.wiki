@@ -82,21 +82,19 @@ The upper bound is, that the total of a net transaction amount plus [fee](#fee) 
 ##### <a id="send-delay">It says Transaction successful, but the balance didn't change.</a>
 You might not see the transaction history and balance updated immediately. Do not worry, balance and history shows public [Cardano blockchain explorer](https://cardanoexplorer.com/) API data, which might be delayed for a minute.
 
-##### <a id="get-ada">Wow do I get some ADA?</a>
+##### <a id="get-ada">Where is my address to receive ADA?</a>
+You can see your addresses to receive funds, when you navigate to `Receive` in the upper menu. It is preferred to use new address to receive funds for enhanced privacy.
 
 ##### <a id="un-used-addresses">What does used and unused addresses mean?</a>
 You can see your addresses to receive funds, when you navigate to `Receive` in the upper menu. 
 
-hla obrazok 1 <img src="https://github.com/vacuumlabs/cardano/raw/master/public_wallet_app/assets/copy.png"  alt="copy icon" style="height:1rem;"> 
-ba veru aj druhy
-<img alt="link to CardanoExplorer" style="height:1rem;" src="https://github.com/vacuumlabs/cardano/raw/master/public_wallet_app/assets/link.png"> 
+For each address, there is a copy to clipboard button <img src="https://github.com/vacuumlabs/cardano/raw/master/public_wallet_app/assets/copy.png"  alt="copy icon" height="14"> 
+and a link to Cardano blockchain explorer <img alt="link to CardanoExplorer" height="14" src="https://github.com/vacuumlabs/cardano/raw/master/public_wallet_app/assets/link.png">, where you can check address history and get QR code for easier address sharing.
 
+It is preferred to use new addresses for receiving funds for enhanced privacy, because sender can see the history of transactions associated with an address. Even though already used addresses work as well.  
 
 ##### <a id="used-addresses">Can I use `Already Used Addresses` to receive funds?</a>
-
-
-##### <a id="send-delay">Cannot see the funds that should have already arrived?</a>
-
+**Yes**, it will work fine. But it is preferred to use new addresses for receiving funds for enhanced privacy, because sender can see the history of transactions associated with an address.
 
 ##### <a id="lost-mnemonic">I have forgotten or lost my mnemonic</a>
 Cardanolite does not really store your funds permanently - each time you interact with it, you have to insert the [mnemonic](#mnemonic) - the root password to your account. If you lose it, we cannot help you to restore the funds.
