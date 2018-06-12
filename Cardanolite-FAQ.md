@@ -1,6 +1,8 @@
 #### Disclaimer
 CardanoLite is not created by Cardano Foundation. The official Cardano team did not review this code and is not responsible for any damage it may cause you. The CardanoLite project is in alpha stage and should be used for penny-transactions only. We appreciate the feedback, especially a review of the crypto-related code.
 
+&nbsp;-&nbsp;[What is Cardano / ADA?](#Cardano)
+
 ### Actions
 Create a new wallet<br>
 &nbsp;-&nbsp;[How to create a new wallet?](#create)<br>
@@ -33,9 +35,6 @@ You are fully responsible for keeping your credentials safe!<br>
 ### Daedalus compatibility
 &nbsp;-&nbsp;[Can I use my Daedalus wallet in CardanoLite?](#daedalus-in)<br>
 &nbsp;-&nbsp;[Can I use my CardanoLite wallet in Daedalus?](#daedalus-export)<br>
-
-### Frequently asked questions:
-&nbsp;-&nbsp;[What is Cardano / ADA?](#Cardano)
 
 ***
 
