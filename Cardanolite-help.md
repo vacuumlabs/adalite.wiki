@@ -40,7 +40,7 @@ You are fully responsible for keeping your credentials safe!<br>
 ***
 
 ##### <a id="create">How to create a new wallet?</a>
-In just one click on the `…or generate a new one` on the main page, you will get a new [mnemonic](#mnemonic) to access a brand new wallet already pre-filled in the login form. 
+Currently, there is only the option to create a wallet directly on the website, through generating a new [mnemonic](#mnemonic) directly there.
 
 **This is the only chance to [save](#keep-safe) it securely** - before you access it for the first time! There is no place we store it for you.
 
@@ -52,7 +52,7 @@ Just enter your [mnemonic](#mnemonic)(passphrase) in the login form and click `G
 For now, we support access by a [mnemonic](#mnemonic). Support for encrypted JSON file and [hardware wallets](#hw-wallet) [Trezor model T](https://trezor.io/) is in progress.
 
 ##### <a id="hw-wallet">How to use hardware wallets?</a>
-Computers might be vulnerable to attacks on program and operating system level. Thus the best security for your private key/passphrase is to store it where no one can steal it from. Special hardware wallet - vault e.g. [Trezor](https://trezor.io/) or [Ledger](https://www.ledgerwallet.com/) is better because public key never leaves the device, but still can sign transactions. Metamask is software (browser extension) vault for Ethereum only, thus it won't work with Cardano.  
+Computers might be vulnerable to attacks on program and operating system level. Thus the best security for your private key/passphrase is to store it where no one can steal it from. Special hardware wallet - vault e.g. [Trezor](https://trezor.io/) or [Ledger](https://www.ledgerwallet.com/) is better since the private key never leaves the device, yet it can sign transactions.
   
 CardanoLite support for [Trezor model T](https://trezor.io/) is in progress.
 
