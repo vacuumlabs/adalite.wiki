@@ -47,7 +47,7 @@ We use the same compatible mnemonics as the [Deadalus](https://daedaluswallet.io
 ##### <a id="keep-safe">How to keep my wallet safe?</a>
 - Beware of phishing - bookmark your crypto related sites, then use those bookmarks and only those. Do not trust links in e-mail, private messages etc. and under any circumstances fill your sensitive data there. 
 - Do not send your credentials via e-mail. 
-- Do not store it as plaintext anywhere on your device. You may handwrite the mnemonic on paper and keep it safe (paper cannot be hacked from network).
+- Do not store it as plain text anywhere on your device. We recommend storing the mnemonic written by hand on paper and keeping it safe.
 - Get yourself a hardware wallet. We are working on [Trezor](https://trezor.io/) support right now.
 - Double check addresses when sending funds. Submitted transactions cannot be reverted. 
 
