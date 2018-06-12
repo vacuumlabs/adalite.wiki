@@ -1,7 +1,7 @@
 #### Disclaimer
 CardanoLite is not created by Cardano Foundation. The official Cardano team did not review this code and is not responsible for any damage it may cause you. The CardanoLite project is in alpha stage and should be used for penny-transactions only. We appreciate the feedback, especially a review of the crypto-related code.
 
-### User actions
+### Topics
 Create a new wallet<br>
 &nbsp;-&nbsp;[How to create a new wallet?](#create)<br>
 Access an existing wallet<br>
