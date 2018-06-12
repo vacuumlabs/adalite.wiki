@@ -1,7 +1,16 @@
 #### Disclaimer
 CardanoLite is not created by Cardano Foundation. The official Cardano team did not review this code and is not responsible for any damage it may cause you. The CardanoLite project is in alpha stage and should be used for penny-transactions only. We appreciate the feedback, especially a review of the crypto-related code.
 
-&nbsp;-&nbsp;[What is Cardano / ADA?](#Cardano)
+### Privacy and security
+You are fully responsible for keeping your credentials safe!<br>
+&nbsp;-&nbsp;[How does Cardanolite handle sensitive data?](#data-security)<br>
+&nbsp;-&nbsp;[What is `mnemonic`?](#mnemonic)<br>
+&nbsp;-&nbsp;[How to keep my wallet safe?](#keep-safe)<br>
+&nbsp;-&nbsp;[I have forgotten or lost my mnemonic](#lost-mnemonic)<br>
+
+### Daedalus compatibility
+&nbsp;-&nbsp;[Can I use my Daedalus wallet in CardanoLite?](#daedalus-in)<br>
+&nbsp;-&nbsp;[Can I use my CardanoLite wallet in Daedalus?](#daedalus-export)<br>
 
 ### Actions
 Create a new wallet<br>
@@ -9,7 +18,7 @@ Create a new wallet<br>
 Access an existing wallet<br>
 &nbsp;-&nbsp;[How can I access my CardanoLite wallet?](#open)<br>
 &nbsp;-&nbsp;[Can I open my Daedalus wallet in CardanoLite?](#daedalus-in)<br>
-&nbsp;-&nbsp;[How to use hardware wallets (Trezor, Ledger, MetaMask)?](#hw-walles)<br>
+&nbsp;-&nbsp;[How to use hardware wallets (Trezor, Ledger)?](#hw-wallets)<br>
 &nbsp;-&nbsp;[Where is my balance?](#balance)<br>
 Send ADA<br> 
 &nbsp;-&nbsp;[How to send funds?](#send)<br>
@@ -25,18 +34,32 @@ Receive ADA<br>
 Refresh<br>
 &nbsp;-&nbsp;[Bance and history seem outdated even after I've pressed 'refresh`.](#send-delay)<br>
 
-### Privacy and security
-You are fully responsible for keeping your credentials safe!<br>
-&nbsp;-&nbsp;[Where does my private data go?](#data-security)<br>
-&nbsp;-&nbsp;[What is that `mnemonic`?](#mnemonic)<br>
-&nbsp;-&nbsp;[How to keep my wallet safe?](#keep-safe)<br>
-&nbsp;-&nbsp;[I have forgotten or lost my mnemonic](#lost-mnemonic)<br>
-
-### Daedalus compatibility
-&nbsp;-&nbsp;[Can I use my Daedalus wallet in CardanoLite?](#daedalus-in)<br>
-&nbsp;-&nbsp;[Can I use my CardanoLite wallet in Daedalus?](#daedalus-export)<br>
-
 ***
+
+##### <a id="data-security">How does Cardanolite handle sensitive data?</a>
+When you open a wallet in CardanoLite, a wallet is created in your browser and stays there until you log out. No sensitive data are sent anywhere out. We cannot see them either. All the data about addresses balances and  transaction history are fetched from public [Cardano blockchain explorer](https://cardanoexplorer.com/) API (we use our own forked instance). The transactions are constructed and signed inside your browser (CardanoLite support for [Trezor model T](https://trezor.io/) is in progress) and signed transaction (not sensitive) is submitted into blockchain via tcp requests proxy. We may log your IP for visits statistics. 
+
+##### <a id="mnemonic">What is `mnemonic`?</a>
+Mnemonic is a passphrase to access a wallet. e.g. `civil void tool perfect avocado sweet immense fluid arrow aerobic boil flash`
+
+We use the same compatible mnemonics as the [Deadalus](https://daedaluswallet.io/) official Cardano client - 12 words form [this wordlist](https://github.com/vacuumlabs/cardano/raw/master/wallet/valid-words.en.js), according to [BIP 39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki) standard.
+
+##### <a id="keep-safe">How to keep my wallet safe?</a>
+- Beware of phishing - bookmark your crypto related sites, then use those bookmarks and only those. Do not trust links in e-mail, private messages etc. and never ever fill your sensitive there. 
+- Do not send your credentials via e-mail. 
+- Do not store it as plaintext anywhere on your device. You may handwrite the mnemonic on paper and keep it safe (paper cannot be hacked from network).
+- Get yourself a hardware wallet. We are working on [Trezor](https://trezor.io/) support right now.
+- Double check addresses when sending funds. Submitted transactions cannot be reverted. 
+
+##### <a id="lost-mnemonic">I have forgotten or lost my mnemonic</a>
+Cardanolite does not really store your funds permanently - each time you interact with it, you have to insert the [mnemonic](#mnemonic) - the root password to your account. If you lose it, we cannot help you to restore the funds.
+
+##### <a id="daedalus-in">Can I use my Daedalus wallet in CardanoLite?</a>
+**No**, since Daedalus use a different address generation algorithm, you will see only a part (if any) of your addresses and funds from Daedalus account.
+
+##### <a id="#daedalus-export">Can I use my CardanoLite wallet in Daedalus?</a>
+**Yes**! You can decide any time to open CardanoLite wallet in [Daedalus](https://daedaluswallet.io/) official wallet app. **But** beware, that **any active usage (sending funds) from Daedalus may break the back compatibility** and you won't be able to use your wallet with CardanoLite anymore (you won't see your addresses (and associated funds) generated randomly by Daedalus)!
+
 
 ##### <a id="create">How to create a new wallet?</a>
 Currently, there is only the option to create a wallet directly on the website, through generating a new [mnemonic](#mnemonic) directly there.
@@ -94,27 +117,3 @@ It is preferred to use new addresses for receiving funds for enhanced privacy be
 
 ##### <a id="used-addresses">Can I use `Already Used Addresses` to receive funds?</a>
 **Yes**, it will work fine. Using new addresses for receiving funds increases your privacy because sender can see the history of transactions associated with an address.
-
-##### <a id="data-security">What happens to my sensitive data?</a>
-When you open a wallet in CardanoLite, a wallet is created in your browser and stays there until you log out. No sensitive data are sent anywhere out. We cannot see them either. All the data about addresses balances and  transaction history are fetched from public [Cardano blockchain explorer](https://cardanoexplorer.com/) API (we use our own forked instance). The transactions are constructed and signed inside your browser (CardanoLite support for [Trezor model T](https://trezor.io/) is in progress) and signed transaction (not sensitive) is submitted into blockchain via tcp requests proxy. We may log your IP for visits statistics. 
-
-##### <a id="mnemonic">What is that `mnemonic`?</a>
-Mnemonic is a passphrase to access a wallet. e.g. `civil void tool perfect avocado sweet immense fluid arrow aerobic boil flash`
-
-We use the same compatible mnemonics as the [Deadalus](https://daedaluswallet.io/) official Cardano client - 12 words form [this wordlist](https://github.com/vacuumlabs/cardano/raw/master/wallet/valid-words.en.js), according to [BIP 39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki) standard.
-
-##### <a id="keep-safe">How to keep my wallet safe?</a>
-- Beware of phishing - bookmark your crypto related sites, then use those bookmarks and only those. Do not trust links in e-mail, private messages etc. and never ever fill your sensitive there. 
-- Do not send your credentials via e-mail. 
-- Do not store it as plaintext anywhere on your device. You may handwrite the mnemonic on paper and keep it safe (paper cannot be hacked from network).
-- Get yourself a hardware wallet. We are working on [Trezor](https://trezor.io/) support right now.
-- Double check addresses when sending funds. Submitted transactions cannot be reverted. 
-
-##### <a id="lost-mnemonic">I have forgotten or lost my mnemonic</a>
-Cardanolite does not really store your funds permanently - each time you interact with it, you have to insert the [mnemonic](#mnemonic) - the root password to your account. If you lose it, we cannot help you to restore the funds.
-
-##### <a id="daedalus-in">Can I use my Daedalus wallet in CardanoLite?</a>
-**No**, since Daedalus use a different address generation algorithm, you will see only a part (if any) of your addresses and funds from Daedalus account.
-
-##### <a id="#daedalus-export">Can I use my CardanoLite wallet in Daedalus?</a>
-**Yes**! You can decide any time to open CardanoLite wallet in [Daedalus](https://daedaluswallet.io/) official wallet app. **But** beware, that **any active usage (sending funds) from Daedalus may break the back compatibility** and you won't be able to use your wallet with CardanoLite anymore (you won't see your addresses (and associated funds) generated randomly by Daedalus)!
