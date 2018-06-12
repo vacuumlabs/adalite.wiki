@@ -77,27 +77,26 @@ The balance shown is fetched from our own [Cardano blockchain explorer](https://
 ##### <a id="fee">How do transaction fees work?</a>
 Each transaction in the Cardano network [costs a fee](https://cardanodocs.com/cardano/transaction-fees/). There aren't any additional charges incurred by Cardanolite. The fee depends linearly on the transaction size in bytes and currently it's usually around 0.17-0.2 ADA. The transaction size is influenced mainly by the number of transaction inputs which may vary depending on your transaction history. Intuitively - the more small inbound transactions you have, the bigger your fees for future outbound transactions may be. You can learn more about Cardano transactions in the [Official Docs](https://cardanodocs.com/cardano/transactions/).
 
-##### <a id="amount"> What is the smallest and the biggest amount I can send?</a>
-Transaction amount in Cardano works with the precision 0.000001 ADA = 1 Lovelace. Thus you can send at least 0.000001 ADA.
+##### <a id="amount"> What is the minimum and the maximum amount I can send?</a>
+Transaction amount in Cardano works with the precision 0.000001 ADA = 1 Lovelace. Thus you must send at least 0.000001 ADA.
 
-The upper bound is, that the total of a net transaction amount plus [fee](#fee) cannot exceed your [balance](#balance).
+The maximum amount sent can be at most your wallet balance minus the [fee](#fee) for that transaction, which may vary.
 
-##### <a id="net-amount">Why can't I send all my funds?</a>
-**Yes, you can** send all your funds, but the total of a net transaction amount plus [the transaction fee](#fee) cannot exceed your [balance](#balance).
+The absolute maximum amount you can currently send in Cardanolite is 9007199254.740991 ADA ((2^53 - 1) / 10^6). 
 
-##### <a id="send-delay">It says Transaction successful, but the balance didn't change.</a>
-You might not see the transaction history and balance updated immediately. Do not worry, balance and history show public [Cardano blockchain explorer](https://cardanoexplorer.com/) API data, which might be delayed for a minute.
+##### <a id="send-delay">It says Transaction successful, but the balance and transaction history didn't change.</a>
+You might not see the transaction history and balance updated immediately, but do not worry, balance and history are based off public [Cardano blockchain explorer](https://cardanoexplorer.com/) API data, which might be delayed for a minute. Please wait ~20 seconds and try to refresh the wallet again.
 
-##### <a id="get-ada">Where is my address to receive ADA?</a>
-You can see your addresses to receive funds when you navigate to `Receive` in the upper menu. It is preferred to use new address to receive funds for enhanced privacy.
-
-##### <a id="un-used-addresses">What do used and unused addresses mean?</a>
-You can see your addresses to receive funds when you navigate to `Receive` in the upper menu. 
+##### <a id="get-ada">Where are my addresses to receive ADA?</a>
+You can see your addresses to receive funds when you navigate to the `Receive` tab in the upper menu. It is preferred to use new address to receive funds for enhanced privacy.
 
 For each address, there is a copy to clipboard button <img src="https://github.com/vacuumlabs/cardano/raw/master/public_wallet_app/assets/copy.png"  alt="copy icon" height="14"> 
 and a link to Cardano blockchain explorer <img alt="link to CardanoExplorer" height="14" src="https://github.com/vacuumlabs/cardano/raw/master/public_wallet_app/assets/link.png">, where you can check address history and get QR code for easier address sharing.
 
-It is preferred to use new addresses for receiving funds for enhanced privacy because sender can see the history of transactions associated with an address. Even though already used addresses work as well.  
+It is preferred to use new addresses for receiving funds for enhanced privacy because sender can see the history of transactions associated with an address. Even though already used addresses work as well. 
+
+##### <a id="un-used-addresses">What do "used" addresses mean?</a>
+Used addresses are addresses that were involved in at least one transaction.
 
 ##### <a id="used-addresses">Can I use `Already Used Addresses` to receive funds?</a>
-**Yes**, it will work fine. Using new addresses for receiving funds increases your privacy because sender can see the history of transactions associated with an address.
+**Yes**, it will work fine. Using new addresses for receiving funds increases your privacy because it is harder to determine/estimate your wallet balance and it also prevents holding funds on an address that had its public key revealed in a transaction. Revealing the public key is currently safe, since it isn't possible to get the private key from it with current knowledge and computational resources.
