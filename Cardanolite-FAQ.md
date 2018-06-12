@@ -67,7 +67,7 @@ Currently, there is only the option to create a wallet directly on the website, 
 For now, we support only access by a [mnemonic](#mnemonic). Support for encrypted JSON files and [hardware wallets](#hw-wallet) [Trezor model T](https://trezor.io/) is in progress.
 
 ##### <a id="hw-wallet">Why hardware wallets are worth it?</a>
-Computers might be vulnerable to attacks on program and operating system level. Thus the best security for your private key/passphrase is to store it where no one can steal it from. Special hardware wallet - vault e.g. [Trezor](https://trezor.io/) or [Ledger](https://www.ledgerwallet.com/) are better since the private key never leaves the device, yet it can sign transactions.
+Computers might be vulnerable to attacks on program and operating system level. Thus the best security for your private key/passphrase is to store it where no one can steal it from. Special hardware wallet - vault e.g. [Trezor](https://trezor.io/) or [Ledger](https://www.ledgerwallet.com/) are better since the private key never leaves the device when signing transactions.
   
 CardanoLite support for [Trezor model T](https://trezor.io/) is in progress.
 
