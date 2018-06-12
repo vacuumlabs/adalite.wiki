@@ -45,7 +45,7 @@ Mnemonic is a passphrase to access a wallet. e.g. `civil void tool perfect avoca
 We use the same compatible mnemonics as the [Deadalus](https://daedaluswallet.io/) official Cardano client - 12 words form [this wordlist](https://github.com/vacuumlabs/cardano/raw/master/wallet/valid-words.en.js), according to [BIP 39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki) standard.
 
 ##### <a id="keep-safe">How to keep my wallet safe?</a>
-- Beware of phishing - bookmark your crypto related sites, then use those bookmarks and only those. Do not trust links in e-mail, private messages etc. and never ever fill your sensitive there. 
+- Beware of phishing - bookmark your crypto related sites, then use those bookmarks and only those. Do not trust links in e-mail, private messages etc. and under any circumstances fill your sensitive data there. 
 - Do not send your credentials via e-mail. 
 - Do not store it as plaintext anywhere on your device. You may handwrite the mnemonic on paper and keep it safe (paper cannot be hacked from network).
 - Get yourself a hardware wallet. We are working on [Trezor](https://trezor.io/) support right now.
