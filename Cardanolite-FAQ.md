@@ -66,10 +66,10 @@ CardanoLite support for [Trezor model T](https://trezor.io/) is in progress.
 ### Daedalus compatibility
 
 ##### <a id="#daedalus-export">Can I use my CardanoLite wallet in Daedalus?</a>
-**Yes** You can decide at any time to import your CardanoLite wallet in [Daedalus](https://daedaluswallet.io/), the official Cardano wallet. **But** after using the wallet to send funds or receiving them to unused addresses in Daedalus, we do not recommend using it again in Cardanolite, since it manages the addresses in a different way than Daedalus which may result in a part of the funds being innaccessible in Cardanolite afterwards. If you would like to return to Cardanolite, we recommend creating a new wallet and sending the funds there from the old one.
+Yes, you can decide at any time to import your CardanoLite wallet in [Daedalus](https://daedaluswallet.io/), the official Cardano wallet. But after using the wallet to send funds or receiving them to unused addresses in Daedalus, we do not recommend using it again in Cardanolite, since it manages the addresses in a different way than Daedalus which may result in a part of the funds being innaccessible in Cardanolite afterwards. If you would like to return to Cardanolite, we recommend creating a new wallet and sending the funds there from the old one.
 
 ##### <a id="daedalus-in">Can I use my Daedalus wallet in CardanoLite?</a>
-**No**, because Daedalus currenctly generates new addresses randomly and Cardanolite uses only a certain range of addresses, you will most likely see in Cardanolite zero balance.
+No, because Daedalus currenctly generates new addresses randomly and Cardanolite uses only a certain range of addresses, you will most likely see in Cardanolite zero balance.
 
 ### Creating a new wallet
 
@@ -113,4 +113,4 @@ and a link to Cardano blockchain explorer <img alt="link to CardanoExplorer" hei
 Used addresses are addresses that were involved in at least one transaction.
 
 ##### <a id="can-i-use-used-addresses">Can I use `Already Used Addresses` to receive funds?</a>
-**Yes**, it will work fine. Using new addresses for receiving funds increases your privacy because it is harder to determine/estimate your wallet balance and it also prevents holding funds on an address that had its public key revealed in a transaction. Revealing the public key is currently safe, since it isn't possible to get the private key from it with current knowledge and computational resources.
+Yes, it will work fine. Using new addresses for receiving funds increases your privacy because it is harder to determine/estimate your wallet balance and it also prevents holding funds on an address that had its public key revealed in a transaction. Revealing the public key is currently safe, since it isn't possible to get the private key from it with current knowledge and computational resources.
