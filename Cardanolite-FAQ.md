@@ -86,7 +86,7 @@ It is also worth noting that Cardanolite searches sequentially only a certain ra
 ### Sending ADA
 
 ##### <a id="fee">How do transaction fees work?</a>
-Each transaction in the Cardano network [costs a fee](https://cardanodocs.com/cardano/transaction-fees/). There aren't any additional charges incurred by Cardanolite. The fee depends linearly on the transaction size in bytes and currently it's usually around 0.17-0.2 ADA. The transaction size is influenced mainly by the number of transaction inputs which may vary depending on your transaction history. Intuitively - the more small inbound transactions you have, the bigger your fees for future outbound transactions may be. You can learn more about Cardano transactions in the [Official Docs](https://cardanodocs.com/cardano/transactions/).
+Each transaction in the Cardano network [costs a fee](https://cardanodocs.com/cardano/transaction-fees/). There aren't any additional charges incurred by Cardanolite. The fee depends linearly on the serialized transaction size in bytes and currently it's usually around 0.17-0.2 ADA per transaction. The transaction size is influenced mainly by the number of transaction inputs, which may vary depending on your transaction history. Intuitively - the more small inbound transactions you have, the bigger your fees for future outbound transactions may be. You can learn more about Cardano transactions in the [Official Docs](https://cardanodocs.com/cardano/transactions/).
 
 ##### <a id="amount">What is the minimum and maximum amount I can send?</a>
 Transaction amount in Cardano works with the precision 0.000001 ADA = 1 Lovelace. Thus you must send at least 0.000001 ADA.
