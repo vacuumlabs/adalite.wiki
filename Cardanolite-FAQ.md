@@ -24,14 +24,11 @@ CardanoLite is not created by Cardano Foundation. The official Cardano team did 
 - **[Sending ADA](#sending-ada)**
   - [How do transaction fees work?](#fee)
   - [What is the minimum and maximum amount I can send?](#amount)
-  - [It says Transaction successful, but the balance didn't change.](#send-delay)
+  - [It says Transaction successful, but the balance and transaction history didn't change.](#send-delay)
 
 - **[Receiving ADA](#receiving-ada)**
-  - [Where are my addresses to receive ADA?](#get-ada)
-  - [What do used and unused addresses mean?](#un-used-addresses)
   - [What do "used" addresses mean?](#used-addresses)
   - [Can I use `Already Used Addresses` to receive funds?](#can-i-use-used-addresses)
-  - [It says Transaction successful, but the balance and transaction history didn't change.](#send-delay)
 
 ***
 ### Privacy and security
@@ -102,12 +99,6 @@ The absolute maximum amount you can theoretically currently send in Cardanolite 
 You might not see the transaction history and balance updated immediately after performing the transaction, but do not worry, balance and history are based on public [Cardano blockchain explorer](https://cardanoexplorer.com/) API data, which might be delayed for a minute. Please wait ~20 seconds and try to refresh the wallet again.
 
 ### Receiving ADA
-
-##### <a id="get-ada">Where are my addresses to receive ADA?</a>
-You can see your addresses to receive funds when you navigate to the `Receive` tab in the upper menu. It is preferred to use new address to receive funds for enhanced privacy.
-
-For each address, there is a copy to clipboard button <img src="https://github.com/vacuumlabs/cardano/raw/master/public_wallet_app/assets/copy.png"  alt="copy icon" height="14"> 
-and a link to Cardano blockchain explorer <img alt="link to CardanoExplorer" height="14" src="https://github.com/vacuumlabs/cardano/raw/master/public_wallet_app/assets/link.png">, where you can check address history and get QR code for easier address sharing.
 
 ##### <a id="used-addresses">What do "used" addresses mean?</a>
 Used addresses are addresses that were involved in at least one transaction.
