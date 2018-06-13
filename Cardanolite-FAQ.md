@@ -19,7 +19,7 @@ Access an existing wallet<br>
 &nbsp;-&nbsp;[How can I access my CardanoLite wallet?](#open)<br>
 &nbsp;-&nbsp;[Can I open my Daedalus wallet in CardanoLite?](#daedalus-in)<br>
 &nbsp;-&nbsp;[How to use hardware wallets (Trezor, Ledger)?](#hw-wallets)<br>
-&nbsp;-&nbsp;[Where is my balance?](#balance)<br>
+&nbsp;-&nbsp;[Where is the wallet balance fetched from?](#balance)<br>
 Send ADA<br> 
 &nbsp;-&nbsp;[How to send funds?](#send)<br>
 &nbsp;-&nbsp;How do transaction fees work?](#fee)<br>
@@ -73,6 +73,8 @@ CardanoLite support for [Trezor model T](https://trezor.io/) is in progress.
 
 ##### <a id="balance">Where is the wallet balance fetched from?</a>
 The balance shown is fetched from our own [Cardano blockchain explorer](https://cardanoexplorer.com/) mirror, hosted at (https://explorer.cardanolite.com). The communication with the blockchain explorer does not involve the exchange of any sensitive data (i.e. private keys), therefore it is safe.
+
+It is also worth noting that Cardanolite searches sequentially only a certain range of addresses, starting from the initial address and ending when 5 consecutive addresses are found to be never used (no transactions recorded with them) in the blockchain explorer. This number is generally called "[gap limit](https://blog.blockonomics.co/bitcoin-what-is-this-gap-limit-4f098e52d7e1)".
 
 ##### <a id="fee">How do transaction fees work?</a>
 Each transaction in the Cardano network [costs a fee](https://cardanodocs.com/cardano/transaction-fees/). There aren't any additional charges incurred by Cardanolite. The fee depends linearly on the transaction size in bytes and currently it's usually around 0.17-0.2 ADA. The transaction size is influenced mainly by the number of transaction inputs which may vary depending on your transaction history. Intuitively - the more small inbound transactions you have, the bigger your fees for future outbound transactions may be. You can learn more about Cardano transactions in the [Official Docs](https://cardanodocs.com/cardano/transactions/).
