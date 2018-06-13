@@ -13,24 +13,23 @@ You are fully responsible for keeping your credentials safe!<br>
 &nbsp;-&nbsp;[Can I use my CardanoLite wallet in Daedalus?](#daedalus-export)<br>
 
 ### Actions
-Create a new wallet<br>
+Creating a new wallet<br>
 &nbsp;-&nbsp;[How to create a new wallet?](#create)<br>
-Access an existing wallet<br>
+Accessing an existing wallet<br>
 &nbsp;-&nbsp;[How can I access my CardanoLite wallet?](#open)<br>
 &nbsp;-&nbsp;[Can I open my Daedalus wallet in CardanoLite?](#daedalus-in)<br>
-&nbsp;-&nbsp;[How to use hardware wallets (Trezor, Ledger)?](#hw-wallets)<br>
+&nbsp;-&nbsp;[Why hardware wallets are worth it?](#hw-wallets)<br>
 &nbsp;-&nbsp;[Where is the wallet balance fetched from?](#balance)<br>
-Send ADA<br> 
-&nbsp;-&nbsp;[](#send)<br>
-&nbsp;-&nbsp;How do transaction fees work?](#fee)<br>
-&nbsp;-&nbsp;[What is the smallest and the biggest amount I can send?](#amount)<br>
-&nbsp;-&nbsp;[Why can't I send all my funds?](#net-amount)<br>
+Sending ADA<br> 
+&nbsp;-&nbsp;[How do transaction fees work?](#fee)<br>
+&nbsp;-&nbsp;[What is the minimum and maximum amount I can send?](#amount)<br>
 &nbsp;-&nbsp;[It says Transaction successful, but the balance didn't change.](#send-delay)<br>
-Receive ADA<br>
-&nbsp;-&nbsp;[How do I get some ADA?](#get-ada)<br>
+Receiving ADA<br>
+&nbsp;-&nbsp;[Where are my addresses to receive ADA?](#get-ada)<br>
 &nbsp;-&nbsp;[What do used and unused addresses mean?](#un-used-addresses)<br>
-&nbsp;-&nbsp;[Can I use `Already Used Addresses` to receive funds?](#used-addresses)<br>
-&nbsp;-&nbsp;[Cannot see the funds that should have already arrived?](#send-delay)<br>
+&nbsp;-&nbsp;[What do "used" addresses mean?](#used-addresses)<br>
+&nbsp;-&nbsp;[Can I use `Already Used Addresses` to receive funds?](#can-i-use-used-addresses)<br>
+&nbsp;-&nbsp;[It says Transaction successful, but the balance and transaction history didn't change.](#send-delay)<br>
 
 ***
 
@@ -64,7 +63,7 @@ Currently, there is only the option to create a wallet directly on the website, 
 ##### <a id="open">How can I access my CardanoLite wallet?</a>
 For now, we support only access by a [mnemonic](#mnemonic). Support for encrypted JSON files and [hardware wallets](#hw-wallet) [Trezor model T](https://trezor.io/) is in progress.
 
-##### <a id="hw-wallet">Why hardware wallets are worth it?</a>
+##### <a id="hw-wallets">Why hardware wallets are worth it?</a>
 Computers might be vulnerable to attacks on program and operating system level. Thus the best security for your private key/passphrase is to store it where no one can steal it from. Dedicated hardware wallets - vaults e.g. [Trezor](https://trezor.io/) or [Ledger](https://www.ledgerwallet.com/) are better since the private key never leaves the device when signing transactions.
   
 CardanoLite support for [Trezor model T](https://trezor.io/) is in progress.
@@ -77,7 +76,7 @@ It is also worth noting that Cardanolite searches sequentially only a certain ra
 ##### <a id="fee">How do transaction fees work?</a>
 Each transaction in the Cardano network [costs a fee](https://cardanodocs.com/cardano/transaction-fees/). There aren't any additional charges incurred by Cardanolite. The fee depends linearly on the transaction size in bytes and currently it's usually around 0.17-0.2 ADA. The transaction size is influenced mainly by the number of transaction inputs which may vary depending on your transaction history. Intuitively - the more small inbound transactions you have, the bigger your fees for future outbound transactions may be. You can learn more about Cardano transactions in the [Official Docs](https://cardanodocs.com/cardano/transactions/).
 
-##### <a id="amount"> What is the minimum and the maximum amount I can send?</a>
+##### <a id="amount">What is the minimum and maximum amount I can send?</a>
 Transaction amount in Cardano works with the precision 0.000001 ADA = 1 Lovelace. Thus you must send at least 0.000001 ADA.
 
 The maximum amount sent can be at most your wallet balance minus the [fee](#fee) for that transaction, which may vary.
@@ -93,8 +92,8 @@ You can see your addresses to receive funds when you navigate to the `Receive` t
 For each address, there is a copy to clipboard button <img src="https://github.com/vacuumlabs/cardano/raw/master/public_wallet_app/assets/copy.png"  alt="copy icon" height="14"> 
 and a link to Cardano blockchain explorer <img alt="link to CardanoExplorer" height="14" src="https://github.com/vacuumlabs/cardano/raw/master/public_wallet_app/assets/link.png">, where you can check address history and get QR code for easier address sharing.
 
-##### <a id="un-used-addresses">What do "used" addresses mean?</a>
+##### <a id="used-addresses">What do "used" addresses mean?</a>
 Used addresses are addresses that were involved in at least one transaction.
 
-##### <a id="used-addresses">Can I use `Already Used Addresses` to receive funds?</a>
+##### <a id="can-i-use-used-addresses">Can I use `Already Used Addresses` to receive funds?</a>
 **Yes**, it will work fine. Using new addresses for receiving funds increases your privacy because it is harder to determine/estimate your wallet balance and it also prevents holding funds on an address that had its public key revealed in a transaction. Revealing the public key is currently safe, since it isn't possible to get the private key from it with current knowledge and computational resources.
