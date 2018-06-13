@@ -3,41 +3,41 @@ CardanoLite is not created by Cardano Foundation. The official Cardano team did 
 
 ## Topics
 
-[Privacy and security](#privacy-and-security)
-&nbsp;-&nbsp;[How does Cardanolite handle sensitive data?](#data-security)<br>
-&nbsp;-&nbsp;[What is `mnemonic`?](#mnemonic)<br>
-&nbsp;-&nbsp;[How to keep my wallet safe?](#keep-safe)<br>
-&nbsp;-&nbsp;[I have forgotten or lost my mnemonic](#lost-mnemonic)<br>
+- **[Privacy and security](#privacy-and-security)**
+  - [How does Cardanolite handle sensitive data?](#data-security)
+  - [What is `mnemonic`?](#mnemonic)
+  - [How to keep my wallet safe?](#keep-safe)
+  - [I have forgotten or lost my mnemonic](#lost-mnemonic)
 
-### Daedalus compatibility
-&nbsp;-&nbsp;[Can I use my Daedalus wallet in CardanoLite?](#daedalus-in)<br>
-&nbsp;-&nbsp;[Can I use my CardanoLite wallet in Daedalus?](#daedalus-export)<br>
+- **[Daedalus compatibility](#daedalus-compatibility)**
+  - [Can I use my Daedalus wallet in CardanoLite?](#daedalus-in)
+  - [Can I use my CardanoLite wallet in Daedalus?](#daedalus-export)
 
-### Creating a new wallet
-&nbsp;-&nbsp;[How to create a new wallet?](#create)<br>
+- **[Creating a new wallet](#creating-a-wallet)**
+  - [How to create a new wallet?](#create)
 
-### Accessing an existing wallet
-&nbsp;-&nbsp;[How can I access my CardanoLite wallet?](#open)<br>
-&nbsp;-&nbsp;[Can I open my Daedalus wallet in CardanoLite?](#daedalus-in)<br>
-&nbsp;-&nbsp;[Why hardware wallets are worth it?](#hw-wallets)<br>
-&nbsp;-&nbsp;[Where is the wallet balance fetched from?](#balance)<br>
+- **[Accessing an existing wallet](#accessing-an-existing-wallet)**
+  - [How can I access my CardanoLite wallet?](#open)
+  - [Can I open my Daedalus wallet in CardanoLite?](#daedalus-in)
+  - [Why hardware wallets are worth it?](#hw-wallets)
+  - [Where is the wallet balance fetched from?](#balance)
 
-### Sending ADA
-&nbsp;-&nbsp;[How do transaction fees work?](#fee)<br>
-&nbsp;-&nbsp;[What is the minimum and maximum amount I can send?](#amount)<br>
-&nbsp;-&nbsp;[It says Transaction successful, but the balance didn't change.](#send-delay)<br>
+- **[Sending ADA](#sending-ada)**
+  - [How do transaction fees work?](#fee)
+  - [What is the minimum and maximum amount I can send?](#amount)
+  - [It says Transaction successful, but the balance didn't change.](#send-delay)
 
-### Receiving ADA
-&nbsp;-&nbsp;[Where are my addresses to receive ADA?](#get-ada)<br>
-&nbsp;-&nbsp;[What do used and unused addresses mean?](#un-used-addresses)<br>
-&nbsp;-&nbsp;[What do "used" addresses mean?](#used-addresses)<br>
-&nbsp;-&nbsp;[Can I use `Already Used Addresses` to receive funds?](#can-i-use-used-addresses)<br>
-&nbsp;-&nbsp;[It says Transaction successful, but the balance and transaction history didn't change.](#send-delay)<br>
+- **[Receiving ADA](#receiving-ada)**
+  - [Where are my addresses to receive ADA?](#get-ada)
+  - [What do used and unused addresses mean?](#un-used-addresses)
+  - [What do "used" addresses mean?](#used-addresses)
+  - [Can I use `Already Used Addresses` to receive funds?](#can-i-use-used-addresses)
+  - [It says Transaction successful, but the balance and transaction history didn't change.](#send-delay)
 
 ***
 ### Privacy and security
 
-<b>You are fully responsible for keeping your credentials safe!</b><br>
+**You are fully responsible for keeping your credentials safe!**<br>
 
 ##### <a id="data-security">How does Cardanolite handle sensitive data?</a>
 When you open a wallet in CardanoLite, a wallet is created in your browser and stays there until you log out. No sensitive data are sent anywhere out. We cannot see them either. All the data about addresses balances and  transaction history are fetched from public [Cardano blockchain explorer](https://cardanoexplorer.com/) API (we use our own forked instance). The transactions are constructed and signed inside your browser (CardanoLite support for [Trezor model T](https://trezor.io/) is in progress) and signed transaction (not sensitive) is submitted into blockchain via tcp requests proxy. We may log your IP for visits statistics. 
