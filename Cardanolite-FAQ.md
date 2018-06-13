@@ -44,9 +44,9 @@ When you load a wallet in CardanoLite, a wallet instance is created in your brow
 We are working on [Trezor model T](https://trezor.io/) support to avoid handling sensitive data (i.e. private keys) even in your own computer.
 
 ##### <a id="mnemonic">What is `mnemonic`?</a>
-Mnemonic is a passphrase to access a wallet. e.g. `civil void tool perfect avocado sweet immense fluid arrow aerobic boil flash`
+A mnemonic is a passphrase consisting usually of 12 or 24 words which serves as a seed to restore the addresses and their respective public and private keys associated with your wallet. A mnemonic looks something like this: `civil void tool perfect avocado sweet immense fluid arrow aerobic boil flash`
 
-We use the same compatible mnemonics as the [Deadalus](https://daedaluswallet.io/) official Cardano client - 12 words form [this wordlist](https://github.com/vacuumlabs/cardano/raw/master/wallet/valid-words.en.js), according to [BIP 39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki) standard.
+We use the same mnemonics and address/keypairs derivation scheme as [Deadalus](https://daedaluswallet.io/) - the official Cardano wallet, following the [BIP 39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki) standard.
 
 ##### <a id="keep-safe">How to keep my wallet safe?</a>
 - Beware of phishing - bookmark your crypto related sites, then use those bookmarks and only those. Do not trust links in e-mail, private messages etc. and under any circumstances fill your sensitive data there. 
