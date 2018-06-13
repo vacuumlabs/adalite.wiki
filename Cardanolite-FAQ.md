@@ -3,7 +3,7 @@ CardanoLite is not created by Cardano Foundation. The official Cardano team did 
 
 ## Topics
 
-### [Privacy and security](privacy-and-security)
+### [Privacy and security](#privacy-and-security)
 &nbsp;-&nbsp;[How does Cardanolite handle sensitive data?](#data-security)<br>
 &nbsp;-&nbsp;[What is `mnemonic`?](#mnemonic)<br>
 &nbsp;-&nbsp;[How to keep my wallet safe?](#keep-safe)<br>
