@@ -39,7 +39,9 @@ CardanoLite is not created by Cardano Foundation. The official Cardano team did 
 **You are fully responsible for keeping your credentials safe!**<br>
 
 ##### <a id="data-security">How does Cardanolite handle sensitive data?</a>
-When you open a wallet in CardanoLite, a wallet is created in your browser and stays there until you log out. No sensitive data are sent anywhere out. We cannot see them either. All the data about addresses balances and  transaction history are fetched from public [Cardano blockchain explorer](https://cardanoexplorer.com/) API (we use our own forked instance). The transactions are constructed and signed inside your browser (CardanoLite support for [Trezor model T](https://trezor.io/) is in progress) and signed transaction (not sensitive) is submitted into blockchain via tcp requests proxy. We may log your IP for visits statistics. 
+When you open a wallet in CardanoLite, a wallet is created in your browser and stays there until you log out or close the tab. No sensitive data are sent outside. All the data about addresses - their balances and transaction history are fetched from our fork of the official [Cardano blockchain explorer](https://cardanoexplorer.com/) API hosted at (https://cardanoexplorer.com). The transactions are constructed and signed inside your browser and the signed transaction (not sensitive, since nobody can modify it without your private keys) is submitted to the Cardano network via our proxy, because the browser cannot send raw TCP requests, which is [the protocol](https://cardanodocs.com/technical/protocols/network-transport/) of the Cardano transaction submission nodes.
+
+We are working on [Trezor model T](https://trezor.io/) support to avoid handling sensitive data (i.e. private keys) even in your own computer.
 
 ##### <a id="mnemonic">What is `mnemonic`?</a>
 Mnemonic is a passphrase to access a wallet. e.g. `civil void tool perfect avocado sweet immense fluid arrow aerobic boil flash`
