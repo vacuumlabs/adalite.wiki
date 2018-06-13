@@ -84,18 +84,16 @@ Transaction amount in Cardano works with the precision 0.000001 ADA = 1 Lovelace
 
 The maximum amount sent can be at most your wallet balance minus the [fee](#fee) for that transaction, which may vary.
 
-The absolute maximum amount you can currently send in Cardanolite is 9007199254.740991 ADA ((2^53 - 1) / 10^6). 
+The absolute maximum amount you can theoretically currently send in Cardanolite is 9007199254.740991 ADA ((2^53 - 1) / 10^6). In the future it may be raised to 45000000000000000 which is the absolute limit for Cardano transactions, as stated in their [docs](https://cardanodocs.com/cardano/transactions/).
 
 ##### <a id="send-delay">It says Transaction successful, but the balance and transaction history didn't change.</a>
-You might not see the transaction history and balance updated immediately, but do not worry, balance and history are based off public [Cardano blockchain explorer](https://cardanoexplorer.com/) API data, which might be delayed for a minute. Please wait ~20 seconds and try to refresh the wallet again.
+You might not see the transaction history and balance updated immediately after performing the transaction, but do not worry, balance and history are based on public [Cardano blockchain explorer](https://cardanoexplorer.com/) API data, which might be delayed for a minute. Please wait ~20 seconds and try to refresh the wallet again.
 
 ##### <a id="get-ada">Where are my addresses to receive ADA?</a>
 You can see your addresses to receive funds when you navigate to the `Receive` tab in the upper menu. It is preferred to use new address to receive funds for enhanced privacy.
 
 For each address, there is a copy to clipboard button <img src="https://github.com/vacuumlabs/cardano/raw/master/public_wallet_app/assets/copy.png"  alt="copy icon" height="14"> 
 and a link to Cardano blockchain explorer <img alt="link to CardanoExplorer" height="14" src="https://github.com/vacuumlabs/cardano/raw/master/public_wallet_app/assets/link.png">, where you can check address history and get QR code for easier address sharing.
-
-It is preferred to use new addresses for receiving funds for enhanced privacy because sender can see the history of transactions associated with an address. Even though already used addresses work as well. 
 
 ##### <a id="un-used-addresses">What do "used" addresses mean?</a>
 Used addresses are addresses that were involved in at least one transaction.
