@@ -21,7 +21,7 @@ Access an existing wallet<br>
 &nbsp;-&nbsp;[How to use hardware wallets (Trezor, Ledger)?](#hw-wallets)<br>
 &nbsp;-&nbsp;[Where is the wallet balance fetched from?](#balance)<br>
 Send ADA<br> 
-&nbsp;-&nbsp;[How to send funds?](#send)<br>
+&nbsp;-&nbsp;[](#send)<br>
 &nbsp;-&nbsp;How do transaction fees work?](#fee)<br>
 &nbsp;-&nbsp;[What is the smallest and the biggest amount I can send?](#amount)<br>
 &nbsp;-&nbsp;[Why can't I send all my funds?](#net-amount)<br>
@@ -31,8 +31,6 @@ Receive ADA<br>
 &nbsp;-&nbsp;[What do used and unused addresses mean?](#un-used-addresses)<br>
 &nbsp;-&nbsp;[Can I use `Already Used Addresses` to receive funds?](#used-addresses)<br>
 &nbsp;-&nbsp;[Cannot see the funds that should have already arrived?](#send-delay)<br>
-Refresh<br>
-&nbsp;-&nbsp;[Bance and history seem outdated even after I've pressed 'refresh`.](#send-delay)<br>
 
 ***
 
