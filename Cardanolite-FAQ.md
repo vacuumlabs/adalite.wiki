@@ -54,7 +54,7 @@ We use the same compatible mnemonics as the [Deadalus](https://daedaluswallet.io
 - Double check addresses when sending funds. Submitted transactions cannot be reverted. 
 
 ##### <a id="lost-mnemonic">I have forgotten or lost my mnemonic</a>
-Cardanolite does not permanently store any data related to your wallet - each time you interact with it, you have to insert the [mnemonic](#mnemonic) - the root password to your account. If you lose it, we cannot help you with restoring it.
+Cardanolite does not permanently store any data related to your wallet - each time you reload the page, you have to reinsert the [mnemonic](#mnemonic) - the root password to your account. If you lose it, we cannot help you with restoring it.
 
 ##### <a id="hw-wallets">Why hardware wallets are worth it?</a>
 Computers might be vulnerable to attacks on program and operating system level. Thus the best security for your private key/passphrase is to store it where no one can steal it from. Dedicated hardware wallets - vaults e.g. [Trezor](https://trezor.io/) or [Ledger](https://www.ledgerwallet.com/) are better since the private key never leaves the device when signing transactions.
