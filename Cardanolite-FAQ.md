@@ -19,7 +19,6 @@ CardanoLite is not created by Cardano Foundation. The official Cardano team did 
 
 - **[Accessing an existing wallet](#accessing-an-existing-wallet)**
   - [How can I access my CardanoLite wallet?](#open)
-  - [Can I open my Daedalus wallet in CardanoLite?](#daedalus-in)
   - [Where is the wallet balance fetched from?](#balance)
 
 - **[Sending ADA](#sending-ada)**
