@@ -51,9 +51,9 @@ We use the same mnemonics and address/keypairs derivation scheme as [Deadalus](h
 ##### <a id="keep-safe">How to keep my wallet safe?</a>
 - Beware of phishing - bookmark your crypto related sites, then use those bookmarks and only those. Do not trust links in e-mail, private messages etc. and under any circumstances fill your sensitive data there. 
 - Do not send your credentials via e-mail. 
-- Do not store it as plain text anywhere on your device. We recommend storing the mnemonic written by hand on paper and keeping it safe.
-- Get yourself a hardware wallet. We are working on [Trezor](https://trezor.io/) support right now.
-- Double check addresses when sending funds. Submitted transactions cannot be reverted. 
+- Do not store your mnemonic as plain text anywhere on your device. We recommend storing it written by hand on paper and keeping it safe.
+- Double check addresses when sending funds. Submitted transactions cannot be reverted.
+- Use a hardware wallet. We are working on [Trezor Model T](https://trezor.io/) support right now, so it will be available soon.
 
 ##### <a id="lost-mnemonic">I have forgotten or lost my mnemonic</a>
 Cardanolite does not permanently store any data related to your wallet - each time you reload the page, you have to reinsert the [mnemonic](#mnemonic) - the root password to your account. If you lose it, we cannot help you with restoring it.
