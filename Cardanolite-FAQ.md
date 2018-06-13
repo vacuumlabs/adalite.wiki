@@ -8,6 +8,7 @@ CardanoLite is not created by Cardano Foundation. The official Cardano team did 
   - [What is `mnemonic`?](#mnemonic)
   - [How to keep my wallet safe?](#keep-safe)
   - [I have forgotten or lost my mnemonic](#lost-mnemonic)
+  - [Why hardware wallets are worth it?](#hw-wallets)
 
 - **[Daedalus compatibility](#daedalus-compatibility)**
   - [Can I use my Daedalus wallet in CardanoLite?](#daedalus-in)
@@ -19,7 +20,6 @@ CardanoLite is not created by Cardano Foundation. The official Cardano team did 
 - **[Accessing an existing wallet](#accessing-an-existing-wallet)**
   - [How can I access my CardanoLite wallet?](#open)
   - [Can I open my Daedalus wallet in CardanoLite?](#daedalus-in)
-  - [Why hardware wallets are worth it?](#hw-wallets)
   - [Where is the wallet balance fetched from?](#balance)
 
 - **[Sending ADA](#sending-ada)**
@@ -57,6 +57,11 @@ We use the same compatible mnemonics as the [Deadalus](https://daedaluswallet.io
 ##### <a id="lost-mnemonic">I have forgotten or lost my mnemonic</a>
 Cardanolite does not permanently store any data related to your wallet - each time you interact with it, you have to insert the [mnemonic](#mnemonic) - the root password to your account. If you lose it, we cannot help you with restoring it.
 
+##### <a id="hw-wallets">Why hardware wallets are worth it?</a>
+Computers might be vulnerable to attacks on program and operating system level. Thus the best security for your private key/passphrase is to store it where no one can steal it from. Dedicated hardware wallets - vaults e.g. [Trezor](https://trezor.io/) or [Ledger](https://www.ledgerwallet.com/) are better since the private key never leaves the device when signing transactions.
+  
+CardanoLite support for [Trezor model T](https://trezor.io/) is in progress.
+
 ### Daedalus compatibility
 
 ##### <a id="#daedalus-export">Can I use my CardanoLite wallet in Daedalus?</a>
@@ -74,11 +79,6 @@ Currently, there is only the option to create a wallet directly on the website, 
 
 ##### <a id="open">How can I access my CardanoLite wallet?</a>
 For now, we support only access by a [mnemonic](#mnemonic). Support for encrypted JSON files and [hardware wallets](#hw-wallet) [Trezor model T](https://trezor.io/) is in progress.
-
-##### <a id="hw-wallets">Why hardware wallets are worth it?</a>
-Computers might be vulnerable to attacks on program and operating system level. Thus the best security for your private key/passphrase is to store it where no one can steal it from. Dedicated hardware wallets - vaults e.g. [Trezor](https://trezor.io/) or [Ledger](https://www.ledgerwallet.com/) are better since the private key never leaves the device when signing transactions.
-  
-CardanoLite support for [Trezor model T](https://trezor.io/) is in progress.
 
 ##### <a id="balance">Where is the wallet balance fetched from?</a>
 The balance shown is fetched from our own [Cardano blockchain explorer](https://cardanoexplorer.com/) mirror, hosted at (https://explorer.cardanolite.com). The communication with the blockchain explorer does not involve the exchange of any sensitive data (i.e. private keys), therefore it is safe.
