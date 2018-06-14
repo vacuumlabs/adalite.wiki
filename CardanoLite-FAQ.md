@@ -79,7 +79,7 @@ Currently, there is only the option to create a wallet directly on the website, 
 For now, we support only access by a [mnemonic](#mnemonic). Support for encrypted JSON files and [hardware wallets](#hw-wallet) [Trezor model T](https://trezor.io/) is in progress.
 
 ##### <a id="balance">Where is the wallet balance fetched from?</a>
-The balance shown is fetched from our own [Cardano blockchain explorer](https://cardanoexplorer.com/) (fork)[https://github.com/vacuumlabs/cardanolite-sl], hosted at (https://explorer.cardanolite.com). The communication with the blockchain explorer does not involve the exchange of any sensitive data (i.e. private keys), therefore it is safe.
+The balance shown is fetched from our own [Cardano blockchain explorer](https://cardanoexplorer.com/) [fork](https://github.com/vacuumlabs/cardanolite-sl), hosted at https://explorer.cardanolite.com. The communication with the blockchain explorer does not involve the exchange of any sensitive data (i.e. private keys), therefore it is safe.
 
 It is also worth noting that CardanoLite searches sequentially only a certain range of addresses, starting from the initial address and ending when 5 consecutive addresses are found to be never used (no transactions recorded with them) in the blockchain explorer. This number is generally called "[gap limit](https://blog.blockonomics.co/bitcoin-what-is-this-gap-limit-4f098e52d7e1)".
 
