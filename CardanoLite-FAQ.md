@@ -20,7 +20,7 @@ CardanoLite is not created by Cardano Foundation. The official Cardano team did 
 - **[Accessing an existing wallet](#accessing-an-existing-wallet)**
   - [How can I access my CardanoLite wallet?](#open)
   - [Where is the wallet balance fetched from?](#balance)
-  - [Why do I only see 10 receive addresses?](#10-addresses)
+  - [Why do I see only 10 receive addresses?](#10-addresses)
 
 - **[Sending ADA](#sending-ada)**
   - [How do transaction fees work?](#fee)
@@ -80,7 +80,7 @@ The balance shown is fetched from our own [Cardano blockchain explorer](https://
 
 It is also worth noting that CardanoLite searches sequentially only a certain range of addresses, starting from the initial address and ending when 5 consecutive addresses are found to be never used (no transactions recorded with them) in the blockchain explorer. This number is generally called "[gap limit](https://blog.blockonomics.co/bitcoin-what-is-this-gap-limit-4f098e52d7e1)".
 
-##### <a id="10-addresses">Why do I only see 10 receive addresses?</a>
+##### <a id="10-addresses">Why do I see only 10 receive addresses?</a>
 
 CardanoLite restricts the amount of addresses per wallet to 10 to provide the best user experience, since it is a web wallet and all the data have to be fetched from the network.
 
