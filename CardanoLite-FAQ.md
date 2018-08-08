@@ -5,7 +5,7 @@ CardanoLite is not created by Cardano Foundation. The official Cardano team did 
 
 - **[Privacy and security](#privacy-and-security)**
   - [How does CardanoLite handle sensitive data?](#data-security)
-  - [What is `mnemonic`?](#mnemonic)
+  - [What is a mnemonic?](#mnemonic)
   - [How to keep my wallet safe?](#keep-safe)
   - [I have forgotten or lost my mnemonic](#lost-mnemonic)
   - [Why hardware wallets are worth it?](#hw-wallets)
@@ -37,7 +37,7 @@ When you load a wallet in CardanoLite, a wallet instance is created in your brow
 
 We are working on [Trezor model T](https://trezor.io/) support to avoid handling sensitive data (i.e. private keys) even in your own computer.
 
-##### <a id="mnemonic">What is `mnemonic`?</a>
+##### <a id="mnemonic">What is a mnemonic?</a>
 A mnemonic is a passphrase consisting usually of 12 or 24 words which serves as a seed to restore the addresses and their respective public and private keys associated with your wallet. A mnemonic looks something like this: `civil void tool perfect avocado sweet immense fluid arrow aerobic boil flash`
 
 We use the same mnemonics and address/keypairs derivation scheme as [Deadalus](https://daedaluswallet.io/) - the official Cardano wallet, following the [BIP 39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki) standard.
