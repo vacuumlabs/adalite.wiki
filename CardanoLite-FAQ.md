@@ -33,12 +33,12 @@ CardanoLite is not created by Cardano Foundation. The official Cardano team did 
 **You are fully responsible for keeping your credentials safe!**<br>
 
 ##### <a id="data-security">How does CardanoLite handle sensitive data?</a>
-When you load a wallet in CardanoLite, a wallet instance is created in your browser and stays there until you log out or close the tab. No sensitive data are sent outside. All the relevant data about addresses - their balances and transaction history, are fetched from our [fork](https://github.com/vacuumlabs/cardanolite-sl) of the official [Cardano blockchain explorer](https://cardanoexplorer.com/) API hosted at https://explorer.cardanolite.com. The transactions are constructed and signed inside your browser and the signed transaction (not sensitive, since nobody can modify it without your private keys) is submitted to the Cardano network via our proxy, because the browser cannot send raw TCP requests, which is [the protocol](https://cardanodocs.com/technical/protocols/network-transport/) of the Cardano transaction submission nodes.
+When you load a wallet in CardanoLite, a wallet instance is created in your browser and stays there until you log out or close the tab. No sensitive data are sent outside. All the relevant data about addresses - their balances and transaction history - are fetched from our [fork](https://github.com/vacuumlabs/cardanolite-sl) of the official [Cardano blockchain explorer](https://cardanoexplorer.com/) API hosted at https://explorer.cardanolite.com. The transactions are constructed and signed inside your browser and the signed transaction (not sensitive, since nobody can modify it without your private keys) is submitted to the Cardano network via our proxy, because the browser cannot send raw TCP requests, which is [the protocol](https://cardanodocs.com/technical/protocols/network-transport/) of the Cardano transaction submission nodes.
 
 We are working on [Trezor model T](https://trezor.io/) support to avoid handling sensitive data (i.e. private keys) even in your own computer.
 
 ##### <a id="mnemonic">What is a mnemonic?</a>
-A mnemonic is a passphrase consisting usually of 12 or 24 words which serves as a seed to restore the addresses and their respective public and private keys associated with your wallet. A mnemonic looks something like this: `civil void tool perfect avocado sweet immense fluid arrow aerobic boil flash`
+A mnemonic is a passphrase, consisting usually of 12 or 24 words, which serves as a seed to restore the addresses and their respective public and private keys associated with your wallet. A mnemonic looks something like this: `civil void tool perfect avocado sweet immense fluid arrow aerobic boil flash`
 
 We use the same mnemonics and address/keypairs derivation scheme as [Deadalus](https://daedaluswallet.io/) - the official Cardano wallet, following the [BIP 39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki) standard.
 
