@@ -34,7 +34,7 @@ AdaLite is not created by Cardano Foundation. The official Cardano team did not 
 **You are fully responsible for keeping your credentials safe!**<br>
 
 ##### <a id="data-security">How does AdaLite handle sensitive data?</a>
-When you load a wallet in AdaLite, a wallet instance is created in your browser and stays there until you log out or close the tab. No sensitive data are sent outside. All the relevant data about addresses - their balances and transaction history - are fetched from our [fork](https://github.com/vacuumlabs/cardanolite-sl) of the official [Cardano blockchain explorer](https://cardanoexplorer.com/) API hosted at https://explorer.cardanolite.com. The transactions are constructed and signed inside your browser and the signed transaction (not sensitive, since nobody can modify it without your private keys) is submitted to the Cardano network via our proxy, because the browser cannot send raw TCP requests, which is [the protocol](https://cardanodocs.com/technical/protocols/network-transport/) of the Cardano transaction submission nodes.
+When you load a wallet in AdaLite, a wallet instance is created in your browser and stays there until you log out or close the tab. No sensitive data are sent outside. All the relevant data about addresses - their balances and transaction history - are fetched from our [fork](https://github.com/vacuumlabs/adalite-sl) of the official [Cardano blockchain explorer](https://cardanoexplorer.com/) API hosted at https://explorer.adalite.io. The transactions are constructed and signed inside your browser and the signed transaction (not sensitive, since nobody can modify it without your private keys) is submitted to the Cardano network via our proxy, because the browser cannot send raw TCP requests, which is [the protocol](https://cardanodocs.com/technical/protocols/network-transport/) of the Cardano transaction submission nodes.
 
 We are working on [Trezor model T](https://trezor.io/) support to avoid handling sensitive data (i.e. private keys) even in your own computer.
 
@@ -77,7 +77,7 @@ Currently, there is only the option to create a wallet directly on the website, 
 For now, we support access by a [mnemonic](#mnemonic) and encrypted JSON. Support for [hardware wallets](#hw-wallet) [Trezor model T](https://trezor.io/) is coming soon.
 
 ##### <a id="balance">Where is the wallet balance fetched from?</a>
-The balance shown is fetched from our own [Cardano blockchain explorer](https://cardanoexplorer.com/) [fork](https://github.com/vacuumlabs/cardanolite-sl), hosted at https://explorer.cardanolite.com. The communication with the blockchain explorer does not involve the exchange of any sensitive data (i.e. private keys), therefore it is safe.
+The balance shown is fetched from our own [Cardano blockchain explorer](https://cardanoexplorer.com/) [fork](https://github.com/vacuumlabs/adalite-sl), hosted at https://explorer.adalite.io. The communication with the blockchain explorer does not involve the exchange of any sensitive data (i.e. private keys), therefore it is safe.
 
 ##### <a id="10-addresses">Why do I see only 10 receive addresses?</a>
 
