@@ -60,7 +60,7 @@ AdaLite support for [Trezor model T](https://trezor.io/) is in progress.
 
 ### Daedalus compatibility
 
-##### <a id="#daedalus-export">Can I use my AdaLite wallet in Daedalus?</a>
+##### <a id="daedalus-export">Can I use my AdaLite wallet in Daedalus?</a>
 Yes, you can decide at any time to import your AdaLite wallet in [Daedalus](https://daedaluswallet.io/), the official Cardano wallet. But after using the wallet to send funds or receiving them to unused addresses in Daedalus, we do not recommend using it again in AdaLite, since it manages the addresses in a different way than Daedalus which may result in a part of the funds being inaccessible in AdaLite afterwards. If you would like to return to AdaLite, we recommend moving the funds to some of the AdaLite receive addresses.
 
 ##### <a id="daedalus-in">Can I use my Daedalus wallet in AdaLite?</a>
