@@ -74,7 +74,7 @@ Currently, there is only the option to create a wallet directly on the website, 
 ### Accessing an existing wallet
 
 ##### <a id="open">How can I access my AdaLite wallet?</a>
-For now, we support access by a [mnemonic](#mnemonic), encrypted JSON. And [hardware wallets](#hw-wallet) [Trezor model T](https://trezor.io/).
+For now, we support access by a [mnemonic](#mnemonic), encrypted JSON and [hardware wallets](#hw-wallet) [Trezor model T](https://trezor.io/).
 
 ##### <a id="balance">Where is the wallet balance fetched from?</a>
 The balance shown is fetched from our own [Cardano blockchain explorer](https://cardanoexplorer.com/) [fork](https://github.com/vacuumlabs/adalite-sl), hosted at https://explorer.adalite.io. The communication with the blockchain explorer does not involve the exchange of any sensitive data (i.e. private keys), therefore it is safe.
