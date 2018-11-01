@@ -1,5 +1,5 @@
 #### Disclaimer
-AdaLite is not created by Cardano Foundation. The official Cardano team did not review this code and is not responsible for any damage it may cause you. The AdaLite project is in alpha stage so use it with caution when you are not using it with a hardware wallet. We appreciate feedback, especially a review of the crypto-related code.
+AdaLite is not created by Cardano Foundation, Emurgo, or IOHK. The official Cardano team has not reviewed this code and is not responsible for any damage it may cause you. The AdaLite project is in alpha stage so use it with caution when you are not using it with a hardware wallet. We appreciate feedback, especially a review of the crypto-related code.
 
 ## Topics
 
