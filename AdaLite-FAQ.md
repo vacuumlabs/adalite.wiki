@@ -3,21 +3,25 @@ AdaLite is not created by Cardano Foundation. The official Cardano team did not 
 
 ## Topics
 
-- **[Privacy and security](#privacy-and-security)**
+- **[Privacy and Security](#privacy-and-security)**
   - [How does AdaLite handle sensitive data?](#data-security)
   - [What is a mnemonic?](#mnemonic)
   - [How to keep my wallet safe?](#keep-safe)
   - [I have forgotten or lost my mnemonic](#lost-mnemonic)
-  - [Why hardware wallets are worth it?](#hw-wallets)
 
-- **[Daedalus compatibility](#daedalus-compatibility)**
+- **[Hardware Wallets](#hardware-wallets)**
+  - [What hardware wallets does AdaLite support?](#hw-wallets-support)
+  - [Why hardware wallets are worth it?](#why-hw-wallets)
+  - [How to use AdaLite with Trezor?](#how-to-use-with-trezor)
+
+- **[Daedalus Compatibility](#daedalus-compatibility)**
   - [Can I use my Daedalus wallet in AdaLite?](#daedalus-in)
   - [Can I use my AdaLite wallet in Daedalus?](#daedalus-export)
 
-- **[Creating a new wallet](#creating-a-wallet)**
+- **[Creating a New Wallet](#creating-a-wallet)**
   - [How to create a new wallet?](#create)
 
-- **[Accessing an existing wallet](#accessing-an-existing-wallet)**
+- **[Accessing an Existing Wallet](#accessing-an-existing-wallet)**
   - [How can I access my AdaLite wallet?](#open)
   - [Where is the wallet balance fetched from?](#balance)
   - [Why do I see only 10 receive addresses?](#10-addresses)
@@ -29,14 +33,14 @@ AdaLite is not created by Cardano Foundation. The official Cardano team did not 
   - [It says Transaction successful, but the balance and transaction history didn't change.](#send-delay)
 
 ***
-### Privacy and security
+### Privacy and Security
 
 **You are fully responsible for keeping your credentials safe!**<br>
 
 ##### <a id="data-security">How does AdaLite handle sensitive data?</a>
 When you load a wallet in AdaLite, a wallet instance is created in your browser and stays there until you log out or close the tab. No sensitive data are sent outside. All the relevant data about addresses - their balances and transaction history - are fetched from our [fork](https://github.com/vacuumlabs/adalite-sl) of the official [Cardano blockchain explorer](https://cardanoexplorer.com/) API hosted at https://explorer.adalite.io. The transactions are constructed and signed inside your browser and the signed transaction (not sensitive, since nobody can modify it without your private keys) is submitted to the Cardano network via our proxy, because the browser cannot send raw TCP requests, which is [the protocol](https://cardanodocs.com/technical/protocols/network-transport/) of the Cardano transaction submission nodes.
 
-We are working on [Trezor model T](https://trezor.io/) support to avoid handling sensitive data (i.e. private keys) even in your own computer.
+We encourage you to use [Trezor model T](https://trezor.io/) to avoid handling sensitive data (i.e. private keys) directly on your own computer.
 
 ##### <a id="mnemonic">What is a mnemonic?</a>
 A mnemonic is a passphrase, consisting usually of 12 or 24 words, which serves as a seed to restore the addresses and their respective public and private keys associated with your wallet. A mnemonic looks something like this: `civil void tool perfect avocado sweet immense fluid arrow aerobic boil flash`
@@ -53,12 +57,19 @@ We use the same mnemonics and address/keypairs derivation scheme as [Deadalus](h
 ##### <a id="lost-mnemonic">I have forgotten or lost my mnemonic</a>
 AdaLite does not permanently store any data related to your wallet - each time you reload the page, you have to reinsert the [mnemonic](#mnemonic) - the root password to your account. If you lose it, we cannot help you with restoring it.
 
-##### <a id="hw-wallets">Why hardware wallets are worth it?</a>
-Computers might be vulnerable to attacks on program and operating system level. Thus the best security for your private key/passphrase is to store it where no one can steal it from. Dedicated hardware wallets - vaults e.g. [Trezor](https://trezor.io/) or [Ledger](https://www.ledgerwallet.com/) are better since the private key never leaves the device when signing transactions.
-  
-AdaLite support for [Trezor model T](https://trezor.io/) is in progress.
+### Hardware Wallets
 
-### Daedalus compatibility
+#### <a id="hw-wallets-support">What hardware wallets does AdaLite support?</a>
+AdaLite currently supports [Trezor model T](https://trezor.io/). Support for other hardware wallets might be added later.
+
+##### <a id="why-hw-wallets">Why hardware wallets are worth it?</a>
+Computers might be vulnerable to attacks on program and operating system level. Thus the best security for your private key/passphrase is to store it where no one can steal it from. Dedicated hardware wallets - vaults e.g. [Trezor](https://trezor.io/) or [Ledger](https://www.ledgerwallet.com/) are better since the private key never leaves the device when signing transactions.
+
+#### <a id="how-to-use-with-trezor">How to use AdaLite with Trezor?</a>
+
+[Link to the tutorial](https://wiki.trezor.io/Cardano_(ADA)).
+
+### Daedalus Compatibility
 
 ##### <a id="daedalus-export">Can I use my AdaLite wallet in Daedalus?</a>
 Yes, you can decide at any time to import your AdaLite wallet in [Daedalus](https://daedaluswallet.io/), the official Cardano wallet. But after using the wallet to send funds or receiving them to unused addresses in Daedalus, we do not recommend using it again in AdaLite, since it manages the addresses in a different way than Daedalus which may result in a part of the funds being inaccessible in AdaLite afterwards. If you would like to return to AdaLite, we recommend moving the funds to some of the AdaLite receive addresses.
@@ -66,12 +77,12 @@ Yes, you can decide at any time to import your AdaLite wallet in [Daedalus](http
 ##### <a id="daedalus-in">Can I use my Daedalus wallet in AdaLite?</a>
 Yes, but bear in mind that Daedalus currently generates new addresses randomly and AdaLite uses only a certain range of addresses, so you will most likely see zero balance in AdaLite. But all the transactions you make with addresses generated by AdaLite should be recognized and almost immediately synced by Daedalus.
 
-### Creating a new wallet
+### Creating a New Wallet
 
 ##### <a id="create">How to create a new wallet?</a>
 Currently, there is only the option to create a wallet directly on the website, through generating a new [mnemonic](#mnemonic) there. You may also use [mnemonics](#mnemonic) generated by any BIP-39 compliant generator. After creating the wallet, you can export it as an encrypted JSON that you can load the next time instead of typing the whole mnemonic.
 
-### Accessing an existing wallet
+### Accessing an Existing Wallet
 
 ##### <a id="open">How can I access my AdaLite wallet?</a>
 For now, we support access by a [mnemonic](#mnemonic), encrypted JSON and [hardware wallets](#hw-wallet) [Trezor model T](https://trezor.io/).
