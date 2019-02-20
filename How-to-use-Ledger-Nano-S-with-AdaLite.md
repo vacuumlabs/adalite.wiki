@@ -2,7 +2,7 @@
 * In order to store your ADA on Ledger device, you will need the following:
 * An [initialized](https://support.ledgerwallet.com/hc/en-us/articles/360000613793) Ledger Nano S with the [latest](https://support.ledgerwallet.com/hc/en-us/articles/360002731113) firmware installed
 * Ledger Live [installed and ready to use](https://support.ledger.com/hc/en-us/articles/360006395233)
-* Any web browser ([Google Chrome](https://www.google.com/chrome/) is recommended)
+* Ledger is currently supported only on Google Chrome ([Google Chrome](https://www.google.com/chrome/)
 
 # Download Cardano app onto your Ledger
 Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523674) on the Ledger site to install the Cardano app and allow your Ledger to work with Cardano blockchain.
