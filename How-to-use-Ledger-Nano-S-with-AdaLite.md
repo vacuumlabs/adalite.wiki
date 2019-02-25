@@ -69,11 +69,11 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 
 ![](https://lh6.googleusercontent.com/TJDAE5Oi88nd6akCQzcg8iN-aTl9fudgf6tBWm5jvbXZOGc6Zv13FOZkPOQ-e54WFXouftTYZF4eS-_G76gnI7QKNaU0qXsNg6GfipqpnVIuXHaOQnhN_ErxlGp2lanQzgYIVhiP)
 
-6. Verify the amount that will be sent and continue by double-tapping both buttons.
+6. Verify the amount that will be sent and continue by pressing both buttons simultaneously.
 
 ![](https://lh6.googleusercontent.com/TJDAE5Oi88nd6akCQzcg8iN-aTl9fudgf6tBWm5jvbXZOGc6Zv13FOZkPOQ-e54WFXouftTYZF4eS-_G76gnI7QKNaU0qXsNg6GfipqpnVIuXHaOQnhN_ErxlGp2lanQzgYIVhiP)
 
-7. Verify the receiving address. You can scroll the address by pressing right and left buttons. Continue by double-tapping both buttons.
+7. Verify the receiving address. You can scroll the address by pressing right and left buttons. Continue by pressing both buttons simultaneously.
 
 ![](https://lh5.googleusercontent.com/RtYDGgyft0cKgAGZI-mNDaJlIzZV0J3pUwtfUF8gjfe4_IQxGSs_HHf1QQ9RzijP9O7QaTkfxadjIqlKqgIjMAh6uhqTlcF3yCZTM3aOZyYX4BMUWP3AHLNAsKJYkuyIs4057WEA)
 
