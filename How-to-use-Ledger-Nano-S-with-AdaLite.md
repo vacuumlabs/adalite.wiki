@@ -25,7 +25,7 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 
 ![](https://lh5.googleusercontent.com/ncq0vHmw-MDoVIKB9JDStV0w1kr3mBevsM4iCWJCHSK2e7qxIugOA2EsUvFQG5Q6NcJ6G0HsKRqMYilViAdywXgc1bQDzohSNi0z2It7efJOgcNz3w_lNcAr7OU42lL0ZY8_OfUF)
 
-5. On Ledger, pass the **Export public key** message by double-tapping both buttons.
+5. On Ledger, pass the Export public key message by pressing both buttons simultaneously.
 
 ![](https://lh3.googleusercontent.com/48MQwLZuAA6-cpri_Yg07qsrTeILIij9vbVZQ8SUwPr5aucdttBO1phSoyR7OHtSkR3kEDKdkFJxOFil5JIfZGmO1R0eG9A4ypUKq5mxaVzSXHXLaCI0w4yHvD9n9YApfQaEJ7cB)
 
