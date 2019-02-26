@@ -6,4 +6,4 @@
 You are probably using Firefox which does not have Ledger support on Adalite for now. We recommend you using Google Chrome instead.
 
 ### "Wallet initialization error" while connecting with my Ledger Nano S
-If you are on a Linux system, please check you have the proper udev rules set. To set them, we recommend you downloading this repository: this repository: https://github.com/LedgerHQ/udev-rules and running the `add_udev_rules.sh` script in the downloaded folder.
+If you are on a Linux system, please check you have the proper udev rules set. To set them, we recommend you downloading this repository: https://github.com/LedgerHQ/udev-rules and executing `./add_udev_rules.sh` in the downloaded folder.
