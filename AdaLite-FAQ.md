@@ -40,7 +40,7 @@ AdaLite is not created by Cardano Foundation, Emurgo, or IOHK. The official Card
 ##### <a id="data-security">How does AdaLite handle sensitive data?</a>
 When you load a wallet in AdaLite, a wallet instance is created in your browser and stays there until you log out or close the tab. No sensitive data are sent outside. All the relevant data about addresses - their balances and transaction history - are fetched from our [fork](https://github.com/vacuumlabs/adalite-sl) of the official [Cardano blockchain explorer](https://cardanoexplorer.com/) API hosted at https://explorer.adalite.io. The transactions are constructed and signed inside your browser and the signed transaction (not sensitive, since nobody can modify it without your private keys) is submitted to the Cardano network via our proxy, because the browser cannot send raw TCP requests, which is [the protocol](https://cardanodocs.com/technical/protocols/network-transport/) of the Cardano transaction submission nodes.
 
-We encourage you to use [Trezor model T](https://trezor.io/) to avoid handling sensitive data (i.e. private keys) directly on your own computer.
+We encourage you to use [Trezor model T](https://trezor.io/?offer_id=12&aff_id=1071&source=help) to avoid handling sensitive data (i.e. private keys) directly on your own computer.
 
 ##### <a id="mnemonic">What is a mnemonic?</a>
 A mnemonic is a passphrase, consisting usually of 12 or 24 words, which serves as a seed to restore the addresses and their respective public and private keys associated with your wallet. A mnemonic looks something like this: `civil void tool perfect avocado sweet immense fluid arrow aerobic boil flash`
@@ -52,7 +52,7 @@ We use the same mnemonics and address/keypairs derivation scheme as [Deadalus](h
 - Do not send your credentials via e-mail. 
 - Do not store your mnemonic as plain text anywhere on your device. We recommend storing it written by hand on paper and keeping it safe.
 - Double check addresses when sending funds. Submitted transactions cannot be reverted.
-- Use a hardware wallet. We currently support [Trezor Model T](https://trezor.io/) - firmware version 2.0.8.
+- Use a hardware wallet. We currently support [Trezor Model T](https://trezor.io/?offer_id=12&aff_id=1071&source=help) - firmware version 2.0.8.
 
 ##### <a id="lost-mnemonic">I have forgotten or lost my mnemonic</a>
 AdaLite does not permanently store any data related to your wallet - each time you reload the page, you have to reinsert the [mnemonic](#mnemonic) - the root password to your account. If you lose it, we cannot help you with restoring it.
@@ -60,10 +60,10 @@ AdaLite does not permanently store any data related to your wallet - each time y
 ### Hardware Wallets
 
 #### <a id="hw-wallets-support">What hardware wallets does AdaLite support?</a>
-AdaLite currently supports [Trezor model T](https://trezor.io/). Support for other hardware wallets might be added later.
+AdaLite currently supports [Trezor model T](https://trezor.io/?offer_id=12&aff_id=1071&source=help). Support for other hardware wallets might be added later.
 
 ##### <a id="why-hw-wallets">Why hardware wallets are worth it?</a>
-Computers might be vulnerable to attacks on program and operating system level. Thus the best security for your private key/passphrase is to store it where no one can steal it from. Dedicated hardware wallets - vaults e.g. [Trezor](https://trezor.io/) or [Ledger](https://www.ledgerwallet.com/) are better since the private key never leaves the device when signing transactions.
+Computers might be vulnerable to attacks on program and operating system level. Thus the best security for your private key/passphrase is to store it where no one can steal it from. Dedicated hardware wallets - vaults e.g. [Trezor](https://trezor.io/?offer_id=12&aff_id=1071&source=help) or [Ledger](https://www.ledger.com?r=8410116f31f3) are better since the private key never leaves the device when signing transactions.
 
 #### <a id="how-to-use-with-trezor">How to use AdaLite with Trezor?</a>
 
@@ -85,7 +85,7 @@ Currently, there is only the option to create a wallet directly on the website, 
 ### Accessing an Existing Wallet
 
 ##### <a id="open">How can I access my AdaLite wallet?</a>
-For now, we support access by a [mnemonic](#mnemonic), encrypted JSON and [hardware wallets](#hw-wallet) [Trezor model T](https://trezor.io/).
+For now, we support access by a [mnemonic](#mnemonic), encrypted JSON and [hardware wallets](#hw-wallet) [Trezor model T](https://trezor.io/?offer_id=12&aff_id=1071&source=help).
 
 ##### <a id="balance">Where is the wallet balance fetched from?</a>
 The balance shown is fetched from our own [Cardano blockchain explorer](https://cardanoexplorer.com/) [fork](https://github.com/vacuumlabs/adalite-sl), hosted at https://explorer.adalite.io. The communication with the blockchain explorer does not involve the exchange of any sensitive data (i.e. private keys), therefore it is safe.
