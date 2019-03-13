@@ -54,7 +54,7 @@ We use the same mnemonics and address/keypairs derivation scheme as [Deadalus](h
 - Do not send your credentials via e-mail. 
 - Do not store your mnemonic as plain text anywhere on your device. We recommend storing it written by hand on paper and keeping it safe.
 - Double check addresses when sending funds. Submitted transactions cannot be reverted.
-- Use a hardware wallet. We currently support [Trezor Model T](https://trezor.io/?offer_id=12&aff_id=1071&source=help) - firmware version 2.0.8.
+- Use a hardware wallet. We currently support [Trezor Model T](https://trezor.io/?offer_id=12&aff_id=1071&source=help) - firmware version 2.1.0.
 
 ##### <a id="lost-mnemonic">I have forgotten or lost my mnemonic</a>
 AdaLite does not permanently store any data related to your wallet - each time you reload the page, you have to reinsert the [mnemonic](#mnemonic) - the root password to your account. If you lose it, we cannot help you with restoring it.
