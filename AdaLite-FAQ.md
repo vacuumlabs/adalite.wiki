@@ -21,7 +21,7 @@ AdaLite is not created by Cardano Foundation, Emurgo, or IOHK. The official Card
 
 - **[Creating a New Wallet](#creating-a-new-wallet)**
   - [How to create a new mnemonic wallet?](#create)
-  - [How to create a new HW wallet?](reate-HW)
+  - [How to create a new HW wallet?](#create-HW)
 
 - **[Accessing an Existing Wallet](#accessing-an-existing-wallet)**
   - [How can I access my AdaLite wallet?](#open)
