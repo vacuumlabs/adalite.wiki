@@ -18,7 +18,7 @@ AdaLite is not created by Cardano Foundation, Emurgo, or IOHK. The official Card
   - [Can I use my Daedalus wallet in AdaLite?](#daedalus-in)
   - [Can I use my AdaLite wallet in Daedalus?](#daedalus-export)
 
-- **[Creating a New Wallet](#creating-a-wallet)**
+- **[Creating a New Wallet](#creating-a-new-wallet)**
   - [How to create a new wallet?](#create)
 
 - **[Accessing an Existing Wallet](#accessing-an-existing-wallet)**
