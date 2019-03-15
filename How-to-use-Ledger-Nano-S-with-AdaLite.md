@@ -62,16 +62,19 @@ Note: If you're on a mobile version of app, you have to click on the Recieve ADA
 
 1. Access your Ledger Cardano wallet as described in chapter **Access your Cardano wallet on Ledger with AdaLite**.
 
-2. Click on the **Send** tab and fill the address and amount fields. Click **Submit**.
+Note: If you're on a mobile version of app, you have to click on the Send ADA tab
 
 ![](https://user-images.githubusercontent.com/46428265/54430858-1a2c8c80-4725-11e9-9bb5-a4d5bbeefbac.png)
+
+2. Fill the address and amount fields in Send ADA formular. Click **Send ADA**.
+
 ![](https://user-images.githubusercontent.com/46428265/54430825-008b4500-4725-11e9-9ad3-3cd1da55fe4c.png)
 
-3. AdaLite will display a confirmation screen, just click Confirm.
+3. AdaLite will display a confirmation screen, just click **Confirm Transaction**.
 
 ![](https://user-images.githubusercontent.com/46428265/54430846-126ce800-4725-11e9-9af2-3c716b2b362d.png)
 
-4. AdaLite will display a spinning waiting button while you confirm the transaction on your Ledger device.
+4. AdaLite will display a waiting screen with spinner and 'Waiting for Ledger...' message while you confirm the transaction on your Ledger device.
 
 ![](https://user-images.githubusercontent.com/46428265/54430847-126ce800-4725-11e9-8ae3-9bab03f9c024.png)
 
@@ -98,4 +101,7 @@ Note: If you're on a mobile version of app, you have to click on the Recieve ADA
 10. AdaLite will submit the transaction. This may take some time (no more than 30 seconds).
 
 ![](https://user-images.githubusercontent.com/46428265/54430848-126ce800-4725-11e9-8594-d1cbffe3974c.png)
+
+11. AdaLite informs you that transaction was successfully submited with green message **Transaction successfull**
+
 ![](https://user-images.githubusercontent.com/46428265/54430856-1a2c8c80-4725-11e9-8bf1-863b4e674013.png)
