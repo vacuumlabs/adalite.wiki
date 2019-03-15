@@ -17,7 +17,7 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 
 ![](https://lh6.googleusercontent.com/PqBY6QPkROfWbMr52BnZz-wLS5TNiPHPwYSLF6h4v6HtQvo3JClBfVNUpltlYm-StNYLRu63nrmrvQJiIUrKYlkIRFUq-hnkxH4o4VYG6ojSPXtFoC8jZB6poF-rrTuVag-pGtXm)
 
-3. On the AdaLite web page, click on the **Hardware wallet** tab, below **How do you want to access your Cardano Wallet** title.
+3. On the AdaLite web page, click on the **Hardware wallet** tab, below **How do you want to access your Cardano Wallet?** title.
 
 ![](https://user-images.githubusercontent.com/46428265/54430772-e2bde000-4724-11e9-85d0-f8e6f14ef0de.png)
 
@@ -45,11 +45,18 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 
 1. Access your Ledger Cardano wallet as described in the chapter **Access your Cardano wallet on Ledger with AdaLite**.
 
-2. Click on the Receive tab and display any address details. Click on Verify on Ledger. Ledger will show you the derivation path and address hash. Confirm that they are correct.
+Note: If you're on a mobile version of app, you have to click on the Recieve ADA tab
 
 ![](https://user-images.githubusercontent.com/46428265/54430859-1a2c8c80-4725-11e9-93cc-0de5382b4cd8.png)
+
+2. Click on **View more** link of any address to see address details. The address detail popup should open and than click on **Verify on Ledger** link. 
+
 ![](https://user-images.githubusercontent.com/46428265/54430823-fff2ae80-4724-11e9-95b5-a4fabb4c0d31.png)
+
+3. AdaLite informs you that address is being verified by **Verifying address..** message and Ledger will show you the derivation path and address hash. Confirm that they are correct.
+
 ![](https://user-images.githubusercontent.com/46428265/54430824-008b4500-4725-11e9-95af-017a0ea161ce.png)
+
 
 # Send ADA from your Ledger with AdaLite
 
