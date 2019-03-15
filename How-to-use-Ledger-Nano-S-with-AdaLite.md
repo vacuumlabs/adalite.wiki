@@ -17,7 +17,7 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 
 ![](https://lh6.googleusercontent.com/PqBY6QPkROfWbMr52BnZz-wLS5TNiPHPwYSLF6h4v6HtQvo3JClBfVNUpltlYm-StNYLRu63nrmrvQJiIUrKYlkIRFUq-hnkxH4o4VYG6ojSPXtFoC8jZB6poF-rrTuVag-pGtXm)
 
-3. On the AdaLite web page, click on the **Hardware wallet** tab, below **How do you want to access your Cardano Wallet?** title.
+3. On the AdaLite web page, click on the **Hardware wallet** tab, under **How do you want to access your Cardano Wallet?** title.
 
 ![](https://user-images.githubusercontent.com/46428265/54430772-e2bde000-4724-11e9-85d0-f8e6f14ef0de.png)
 
@@ -45,7 +45,7 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 
 1. Access your Ledger Cardano wallet as described in the chapter **Access your Cardano wallet on Ledger with AdaLite**.
 
-Note: If you're on a mobile version of the app, you have to click on the Recieve ADA tab
+Note: If you're on a mobile version of the app, you have to click on the Recieve ADA tab (mobile version image below).
 
 ![](https://user-images.githubusercontent.com/46428265/54430859-1a2c8c80-4725-11e9-93cc-0de5382b4cd8.png)
 
@@ -62,7 +62,7 @@ Note: If you're on a mobile version of the app, you have to click on the Recieve
 
 1. Access your Ledger Cardano wallet as described in chapter **Access your Cardano wallet on Ledger with AdaLite**.
 
-Note: If you're on a mobile version of the app, you have to click on the Send ADA tab
+Note: If you're on a mobile version of the app, you have to click on the Send ADA tab (mobile version image below).
 
 ![](https://user-images.githubusercontent.com/46428265/54430858-1a2c8c80-4725-11e9-9bb5-a4d5bbeefbac.png)
 
