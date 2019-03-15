@@ -20,10 +20,11 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 3. On the AdaLite web page, click on the **Hardware wallet** tab and here choose the **use LEDGER** option.
 
 ![](https://user-images.githubusercontent.com/46428265/54430772-e2bde000-4724-11e9-85d0-f8e6f14ef0de.png)
+![](https://user-images.githubusercontent.com/46428265/54430788-e94c5780-4724-11e9-9891-f453864aa8ef.png)
 
 4. AdaLite will show **Loading wallet data...** message and wait for inputs from Ledger.
 
-![](https://lh5.googleusercontent.com/ncq0vHmw-MDoVIKB9JDStV0w1kr3mBevsM4iCWJCHSK2e7qxIugOA2EsUvFQG5Q6NcJ6G0HsKRqMYilViAdywXgc1bQDzohSNi0z2It7efJOgcNz3w_lNcAr7OU42lL0ZY8_OfUF)
+![](https://user-images.githubusercontent.com/46428265/54430796-ec474800-4724-11e9-80d3-edf3be73c0a4.png)
 
 5. On Ledger, pass the Export public key message by pressing both buttons simultaneously.
 
@@ -35,7 +36,7 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 
 7. You successfully accessed your Cardano wallet on the Ledger device. You can see your current balance and past transactions (if any).
 
-![](https://lh5.googleusercontent.com/U7QRykJo_RHRayJhrTp16IQ5F4izaQELqRwvQEzPD-hO8XIIVBEb6LY7slbS_E0N9mQOhkQtsZ7e8amD4q4Mfo9P729AcUQ7mfif-ZGJlBPabgNgIPLkoyD5fnTbWVsWt2KJvBfX)
+![](https://user-images.githubusercontent.com/46428265/54430821-fff2ae80-4724-11e9-9fd7-c4a3bc37b1e3.png)
 
 # Verify the receive address on your Ledger with AdaLite
 
