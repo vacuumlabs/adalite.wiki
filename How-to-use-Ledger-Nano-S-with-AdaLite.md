@@ -54,15 +54,16 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 
 2. Click on the **Send** tab and fill the address and amount fields. Click **Submit**.
 
-![](https://lh5.googleusercontent.com/EQSAjoilmIlgFyqVvUf_mjfiMIZ43efFdtlJ0A-7W8wR1fsl2Az-FWnSsY3I2IpXRDXWfs6GI9DF4Uha22zYKZiDHZWWQ-VIGmYVdAga5Rd_rvFAQhhfztT3MBZYjwXEsHIMxPW9)
+![](https://user-images.githubusercontent.com/46428265/54430858-1a2c8c80-4725-11e9-9bb5-a4d5bbeefbac.png)
+![](https://user-images.githubusercontent.com/46428265/54430825-008b4500-4725-11e9-9ad3-3cd1da55fe4c.png)
 
 3. AdaLite will display a confirmation screen, just click Confirm.
 
-![](https://lh6.googleusercontent.com/w3TAL1WADrf2nRmZ23iqUU1pl1y7x9maKMj2PoQ-sgvrud6YWlcmppsjua-WJwEDZnK_Ig-FqeMRauJIadM7_vDE-TlNoWBaw8XADMDqMU8yYRKtGeeJ6_X3-pPwq5_9UWF2a_lR)
+![](https://user-images.githubusercontent.com/46428265/54430846-126ce800-4725-11e9-9af2-3c716b2b362d.png)
 
 4. AdaLite will display a spinning waiting button while you confirm the transaction on your Ledger device.
 
-![](https://lh5.googleusercontent.com/8b9TEAndBfuHWE0KNBzjD9zcOM1i-7o3ZsC1Ztj6w3KRU8i1JI1olO9Wl8EfpB148z2ZhX1j-34dEOdJbzsV42jXNcs_Kp3rwGeuBFND1pJNNarf54A4c9YipbBjYBjvSoduKWPq)
+![](https://user-images.githubusercontent.com/46428265/54430847-126ce800-4725-11e9-8ae3-9bab03f9c024.png)
 
 5. Confirm that you want to start a new transaction by pressing the right button on your Ledger device.
 
@@ -86,4 +87,5 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 
 10. AdaLite will submit the transaction. This may take some time (no more than 30 seconds).
 
-![](https://lh4.googleusercontent.com/mNMvny9amTVYGHpOJuZlgvr_63caanIOWYv5uMJKWN0PclIdVodNqSwTgokQlzkfZ4GfPgWpwu7oS2j24um3mdzfUQguyIWZev-_zjnWyKnpoh4V3OS3Ax_t7G4mdTzHy2XnUupa)
+![](https://user-images.githubusercontent.com/46428265/54430848-126ce800-4725-11e9-8594-d1cbffe3974c.png)
+![](https://user-images.githubusercontent.com/46428265/54430856-1a2c8c80-4725-11e9-8bf1-863b4e674013.png)
