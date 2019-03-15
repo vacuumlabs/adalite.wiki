@@ -17,24 +17,27 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 
 ![](https://lh6.googleusercontent.com/PqBY6QPkROfWbMr52BnZz-wLS5TNiPHPwYSLF6h4v6HtQvo3JClBfVNUpltlYm-StNYLRu63nrmrvQJiIUrKYlkIRFUq-hnkxH4o4VYG6ojSPXtFoC8jZB6poF-rrTuVag-pGtXm)
 
-3. On the AdaLite web page, click on the **Hardware wallet** tab and here choose the **use LEDGER** option.
+3. On the AdaLite web page, click on the **Hardware wallet** tab, below **How do you want to access your Cardano Wallet** title.
 
 ![](https://user-images.githubusercontent.com/46428265/54430772-e2bde000-4724-11e9-85d0-f8e6f14ef0de.png)
+
+4. Here click on **Unlock with Ledger** button.
+
 ![](https://user-images.githubusercontent.com/46428265/54430788-e94c5780-4724-11e9-9891-f453864aa8ef.png)
 
-4. AdaLite will show **Loading wallet data...** message and wait for inputs from Ledger.
+5. AdaLite will show **Loading wallet data...** message and wait for inputs from Ledger.
 
 ![](https://user-images.githubusercontent.com/46428265/54430796-ec474800-4724-11e9-80d3-edf3be73c0a4.png)
 
-5. On Ledger, pass the Export public key message by pressing both buttons simultaneously.
+6. On Ledger, pass the Export public key message by pressing both buttons simultaneously.
 
 ![](https://lh3.googleusercontent.com/48MQwLZuAA6-cpri_Yg07qsrTeILIij9vbVZQ8SUwPr5aucdttBO1phSoyR7OHtSkR3kEDKdkFJxOFil5JIfZGmO1R0eG9A4ypUKq5mxaVzSXHXLaCI0w4yHvD9n9YApfQaEJ7cB)
 
-6. On Ledger, **Confirm the export of public key** to AdaLite by clicking the appropriate button.
+7. On Ledger, **Confirm the export of public key** to AdaLite by clicking the appropriate button.
 
 ![](https://lh6.googleusercontent.com/n2EA8q7lzQWnbYLY7YccdM3Su4RK7jqbq1WKcrBf1u-1x7EHYHUzKMSDQxVW70bd4Erw0IY2piZotNwqUsSTEU7D15oqCfTcMXAFb8GmurH_b1Xdu3eohXvLYgwXZkSxE0X7xaG6)
 
-7. You successfully accessed your Cardano wallet on the Ledger device. You can see your current balance and past transactions (if any).
+8. You successfully accessed your Cardano wallet on the Ledger device. You can see your current balance, past transactions (if any) and your recieve addresses.
 
 ![](https://user-images.githubusercontent.com/46428265/54430821-fff2ae80-4724-11e9-9fd7-c4a3bc37b1e3.png)
 
