@@ -19,7 +19,7 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 
 3. On the AdaLite web page, click on the **Hardware wallet** tab and here choose the **use LEDGER** option.
 
-![](https://lh4.googleusercontent.com/w2TZQOVH3V2hDCHewa7hUgi1C8QtpWtxxGH0FUfJKOn5aa0EZ55mQ0oue2EXndxriATYBh-q7G-QaOIy69aoxO4zcEgksOqz-DuwAPij2yLsIznGlv5gcbY5hs2VzrJCgeXNpwlt)
+![](https://user-images.githubusercontent.com/46428265/54430772-e2bde000-4724-11e9-85d0-f8e6f14ef0de.png)
 
 4. AdaLite will show **Loading wallet data...** message and wait for inputs from Ledger.
 
