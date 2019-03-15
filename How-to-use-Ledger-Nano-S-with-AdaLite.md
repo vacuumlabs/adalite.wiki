@@ -44,11 +44,9 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 
 2. Click on the Receive tab and display any address details. Click on Verify on Ledger. Ledger will show you the derivation path and address hash. Confirm that they are correct.
 
-![](https://lh5.googleusercontent.com/LPpFMNf2FnC6UuN1IhLXHRR0NdwjWTs6ZhQO70pfmdkyDZMtFheiQDV4p6f4U22L-_1RDRRfxpGGl8vqZS4n8iRkHmLtrNHRxoTZqN1pVp2Yy2UI1zuuL_9XS09xpktnmS8Qt2Sl)
-
-3. After confirmation, AdaLite will allow you to work with the confirmed address.
- 
-![](https://lh5.googleusercontent.com/GPZtYnNSBCDTADQUQloYM8opoPHGfjcwxppcZnF6ompAHNxc-rIWloWkksAxWZpAYHIfn-DHGaFTdK92aZ5dLbgqcxsrPl_qE9dlxbh5dvYht7mRJDk2bxd66XiQFcs9LHq42xU8)
+![](https://user-images.githubusercontent.com/46428265/54430859-1a2c8c80-4725-11e9-93cc-0de5382b4cd8.png)
+![](https://user-images.githubusercontent.com/46428265/54430823-fff2ae80-4724-11e9-95b5-a4fabb4c0d31.png)
+![](https://user-images.githubusercontent.com/46428265/54430824-008b4500-4725-11e9-95af-017a0ea161ce.png)
 
 # Send ADA from your Ledger with AdaLite
 
