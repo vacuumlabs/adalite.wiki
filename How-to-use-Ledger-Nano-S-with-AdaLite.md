@@ -74,7 +74,7 @@ Note: If you're on a mobile version of app, you have to click on the Send ADA ta
 
 ![](https://user-images.githubusercontent.com/46428265/54430846-126ce800-4725-11e9-9af2-3c716b2b362d.png)
 
-4. AdaLite will display a waiting screen with spinner and 'Waiting for Ledger...' message while you confirm the transaction on your Ledger device.
+4. AdaLite will display a waiting screen with spinner and **Waiting for Ledger...** message while you confirm the transaction on your Ledger device.
 
 ![](https://user-images.githubusercontent.com/46428265/54430847-126ce800-4725-11e9-8ae3-9bab03f9c024.png)
 
