@@ -51,11 +51,11 @@ Note: If you're on a mobile version of the app, you have to click on the Recieve
 
 2. Click on **View more** link of any address to see address details. The address detail popup should open and than click on **Verify on Ledger** link. 
 
-![](https://user-images.githubusercontent.com/46428265/54430823-fff2ae80-4724-11e9-95b5-a4fabb4c0d31.png)
+![](https://user-images.githubusercontent.com/4980147/54925306-5377b000-4f0e-11e9-8322-3ba34326cace.png)
 
 3. AdaLite informs you that address is being verified by **Verifying address..** message and Ledger will show you the derivation path and address hash. Confirm that they are correct.
 
-![](https://user-images.githubusercontent.com/4980147/54925035-cd5b6980-4f0d-11e9-9efc-e21e7b9ca1e6.png)
+![](https://user-images.githubusercontent.com/4980147/54925219-24f9d500-4f0e-11e9-89dd-1201be353f7e.png)
 
 
 # Send ADA from your Ledger with AdaLite
