@@ -37,7 +37,7 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360020095
 
 ![](https://lh6.googleusercontent.com/n2EA8q7lzQWnbYLY7YccdM3Su4RK7jqbq1WKcrBf1u-1x7EHYHUzKMSDQxVW70bd4Erw0IY2piZotNwqUsSTEU7D15oqCfTcMXAFb8GmurH_b1Xdu3eohXvLYgwXZkSxE0X7xaG6)
 
-8. You successfully accessed your Cardano wallet on the Ledger device. You can see your current balance, past transactions (if any) and your recieve addresses.
+8. You successfully accessed your Cardano wallet on the Ledger device. You can see your current balance, past transactions (if any) and your receive addresses.
 
 ![](https://user-images.githubusercontent.com/46428265/54430821-fff2ae80-4724-11e9-9fd7-c4a3bc37b1e3.png)
 
