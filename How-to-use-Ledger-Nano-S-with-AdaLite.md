@@ -47,7 +47,7 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 
 Note: If you're on a mobile version of the app, you have to click on the Recieve ADA tab (mobile version image below).
 
-![](https://user-images.githubusercontent.com/4980147/54925021-c7fe1f00-4f0d-11e9-9d9a-8e7f3c4da287.png)
+![](https://user-images.githubusercontent.com/46428265/54430859-1a2c8c80-4725-11e9-93cc-0de5382b4cd8.png)
 
 2. Click on **View more** link of any address to see address details. The address detail popup should open and than click on **Verify on Ledger** link. 
 
