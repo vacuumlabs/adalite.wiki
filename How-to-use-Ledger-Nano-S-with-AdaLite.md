@@ -1,19 +1,19 @@
 # Before you start
-* In order to store your ADA on Ledger device, you will need the following:
+* In order to store your ADA on the Ledger Nano S device, you will need the following:
 * An [initialized](https://support.ledgerwallet.com/hc/en-us/articles/360000613793) Ledger Nano S with the [latest](https://support.ledgerwallet.com/hc/en-us/articles/360002731113) firmware installed
 * Ledger Live [installed and ready to use](https://support.ledger.com/hc/en-us/articles/360006395233)
-* Ledger is currently supported only on Google Chrome ([Google Chrome](https://www.google.com/chrome/)
+* Ledger Nano S is currently supported only on [Google Chrome](https://www.google.com/chrome/)
 
-# Download Cardano app onto your Ledger
-Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523674) on the Ledger site to install the Cardano app and allow your Ledger to work with Cardano blockchain.
+# Download Cardano app onto your Ledger device
+Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360020095874) on the Ledger site to install the Cardano app and allow your Ledger device to work with Cardano blockchain.
 
-# Access your Cardano wallet on Ledger with AdaLite
+# Access your Cardano wallet on Ledger Nano S with AdaLite
 
 1. Make sure that the site you are visiting is [https://adalite.io](https://adalite.io). Plug in your Ledger Nano S, enter your PIN code and choose **Cardano app**. 
 
 ![](https://lh6.googleusercontent.com/n0viYypaO_C4qoAuA4QOwIIBeB-CAnlX39u51E6sSNdPO-ufeyGUZjQrC-RQby-mGuleV3bk8w44H74t0gHQGOqrW6qqia5Le4wUwoeaef_HtFSn5FsUk6Q8WV4qEj_P_b2fVMup)
 
-2. Ledger should be in **Waiting for commands…** mode 
+2. Ledger device should be in **Waiting for commands…** mode 
 
 ![](https://lh6.googleusercontent.com/PqBY6QPkROfWbMr52BnZz-wLS5TNiPHPwYSLF6h4v6HtQvo3JClBfVNUpltlYm-StNYLRu63nrmrvQJiIUrKYlkIRFUq-hnkxH4o4VYG6ojSPXtFoC8jZB6poF-rrTuVag-pGtXm)
 
@@ -25,15 +25,15 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 
 ![](https://user-images.githubusercontent.com/46428265/54430788-e94c5780-4724-11e9-9891-f453864aa8ef.png)
 
-5. AdaLite will show **Loading wallet data...** message and wait for inputs from Ledger.
+5. AdaLite will show **Loading wallet data...** message and wait for inputs from the Ledger device.
 
 ![](https://user-images.githubusercontent.com/46428265/54430796-ec474800-4724-11e9-80d3-edf3be73c0a4.png)
 
-6. On Ledger, pass the Export public key message by pressing both buttons simultaneously.
+6. On the Ledger device, pass the Export public key message by pressing both buttons simultaneously.
 
 ![](https://lh3.googleusercontent.com/48MQwLZuAA6-cpri_Yg07qsrTeILIij9vbVZQ8SUwPr5aucdttBO1phSoyR7OHtSkR3kEDKdkFJxOFil5JIfZGmO1R0eG9A4ypUKq5mxaVzSXHXLaCI0w4yHvD9n9YApfQaEJ7cB)
 
-7. On Ledger, **Confirm the export of public key** to AdaLite by clicking the appropriate button.
+7. On the device, **Confirm the export of public key** to AdaLite by clicking the appropriate button.
 
 ![](https://lh6.googleusercontent.com/n2EA8q7lzQWnbYLY7YccdM3Su4RK7jqbq1WKcrBf1u-1x7EHYHUzKMSDQxVW70bd4Erw0IY2piZotNwqUsSTEU7D15oqCfTcMXAFb8GmurH_b1Xdu3eohXvLYgwXZkSxE0X7xaG6)
 
@@ -41,26 +41,26 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360006523
 
 ![](https://user-images.githubusercontent.com/46428265/54430821-fff2ae80-4724-11e9-9fd7-c4a3bc37b1e3.png)
 
-# Verify the receive address on your Ledger with AdaLite
+# Verify the receive address on your Ledger Nano S with AdaLite
 
-1. Access your Ledger Cardano wallet as described in the chapter **Access your Cardano wallet on Ledger with AdaLite**.
+1. Access your Ledger Cardano wallet as described in the chapter **Access your Cardano wallet on Ledger Nano S with AdaLite**.
 
 Note: If you're on a mobile version of the app, you have to click on the Recieve ADA tab (mobile version image below).
 
 ![](https://user-images.githubusercontent.com/46428265/54430859-1a2c8c80-4725-11e9-93cc-0de5382b4cd8.png)
 
-2. Click on **View more** link of any address to see address details. The address detail popup should open and than click on **Verify on Ledger** link. 
+2. Click on **View more** link of any address to see address details. The address detail popup should open and then click on **Verify on Ledger** link. 
 
 ![](https://user-images.githubusercontent.com/4980147/54925306-5377b000-4f0e-11e9-8322-3ba34326cace.png)
 
-3. AdaLite informs you that address is being verified by **Verifying address..** message and Ledger will show you the derivation path and address hash. Confirm that they are correct.
+3. AdaLite informs you that address is being verified by **Verifying address..** message and Ledger device will show you the derivation path and address hash. Confirm that they are correct.
 
 ![](https://user-images.githubusercontent.com/4980147/54925219-24f9d500-4f0e-11e9-89dd-1201be353f7e.png)
 
 
-# Send ADA from your Ledger with AdaLite
+# Send ADA from your Ledger Nano S with AdaLite
 
-1. Access your Ledger Cardano wallet as described in chapter **Access your Cardano wallet on Ledger with AdaLite**.
+1. Access your Ledger Cardano wallet as described in chapter **Access your Cardano wallet on Ledger Nano S with AdaLite**.
 
 Note: If you're on a mobile version of the app, you have to click on the Send ADA tab (mobile version image below).
 
@@ -105,3 +105,7 @@ Note: If you're on a mobile version of the app, you have to click on the Send AD
 11. AdaLite informs you that transaction was successfully submitted with green message **Transaction successful**
 
 ![](https://user-images.githubusercontent.com/46428265/54430856-1a2c8c80-4725-11e9-8bf1-863b4e674013.png)
+
+# Additional support
+* For further Ledger Nano S device-related troubleshooting please refer to the official [Ledger website] (https://www.google.com/chrome/) or contact them [directly](https://support.ledger.com/hc/en-us/requests/new)
+* For AdaLite website related issues, please review this [Troubleshooting section](https://github.com/vacuumlabs/adalite/wiki/Troubleshooting) or contact us at [adalite@vacuumlabs.com](mailto:adalite@vacuumlabs.com)
