@@ -1,6 +1,6 @@
 ## Hardware Wallets
 
-- First of all, please make sure you have your adblocker turned off on AdaLite
+First of all, please make sure you have your adblocker turned off on AdaLite - this may cause problems both on Ledger and Trezor, since they may trigger popups.
 
 ### "Wallet initialization error" or stuck on "Waiting for Commands..." while connecting with my Ledger Nano S/X
 
