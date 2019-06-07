@@ -26,22 +26,24 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360020095
 
 ![](https://user-images.githubusercontent.com/46428265/54430788-e94c5780-4724-11e9-9891-f453864aa8ef.png)
 
+<--
 5. If a dropdown with devices appears, select Nano S (or Nano X) and click "Connect".
 ![](https://user-images.githubusercontent.com/4980147/58401590-936a2900-805e-11e9-8f2a-9d1779774658.png)
+!-->
 
-6. AdaLite will show **Loading wallet data...** message and wait for inputs from the Ledger device.
+5. AdaLite will show **Loading wallet data...** message and wait for inputs from the Ledger device.
 
 ![](https://user-images.githubusercontent.com/46428265/54430796-ec474800-4724-11e9-80d3-edf3be73c0a4.png)
 
-7. On the Ledger device, pass the Export public key message by pressing both buttons simultaneously.
+6. On the Ledger device, pass the Export public key message by pressing both buttons simultaneously.
 
 ![](https://lh3.googleusercontent.com/48MQwLZuAA6-cpri_Yg07qsrTeILIij9vbVZQ8SUwPr5aucdttBO1phSoyR7OHtSkR3kEDKdkFJxOFil5JIfZGmO1R0eG9A4ypUKq5mxaVzSXHXLaCI0w4yHvD9n9YApfQaEJ7cB)
 
-8. On the device, **Confirm the export of public key** to AdaLite by clicking the appropriate button.
+7. On the device, **Confirm the export of public key** to AdaLite by clicking the appropriate button.
 
 ![](https://lh6.googleusercontent.com/n2EA8q7lzQWnbYLY7YccdM3Su4RK7jqbq1WKcrBf1u-1x7EHYHUzKMSDQxVW70bd4Erw0IY2piZotNwqUsSTEU7D15oqCfTcMXAFb8GmurH_b1Xdu3eohXvLYgwXZkSxE0X7xaG6)
 
-9. You successfully accessed your Cardano wallet on the Ledger device. You can see your current balance, past transactions (if any) and your receive addresses.
+8. You successfully accessed your Cardano wallet on the Ledger device. You can see your current balance, past transactions (if any) and your receive addresses.
 
 ![](https://user-images.githubusercontent.com/46428265/54430821-fff2ae80-4724-11e9-9fd7-c4a3bc37b1e3.png)
 
