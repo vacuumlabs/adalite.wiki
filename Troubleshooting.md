@@ -1,12 +1,11 @@
+## Hardware Wallets
+
 ### General troubleshooting steps you should try before contacting us
 - Disable all ad-blockers on AdaLite
 - Update you Ledger firmware and Ledger apps to the latest versions
 - Try to initialize Ledger on AdaLite both in Chrome and Firefox browsers in Incognito(Chrome)/Private(Firefox) mode
 - If the initialization is interrupted with Windows Security Verification pop-up, ignore this and continue (or even try to move the popup away by dragging - interaction with the popup will cancel the connection with Ledger
 
-## Hardware Wallets
-
-First of all, please make sure you have your adblocker turned off on AdaLite - this may cause problems both on Ledger and Trezor, since they may trigger popups.
 
 ### "Wallet initialization error" or stuck on "Waiting for Commands..." while connecting with my Ledger Nano S/X
 
