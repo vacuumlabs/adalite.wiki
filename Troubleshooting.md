@@ -5,7 +5,7 @@
 - Update you Ledger firmware and Ledger apps to the latest versions
 - Try to initialize Ledger on AdaLite both in Chrome and Firefox browsers in Incognito(Chrome)/Private(Firefox) mode
 - If the initialization is interrupted with Windows Security Verification pop-up, ignore this and continue (or even try to move the popup away by dragging - interaction with the popup will cancel the connection with Ledger
-
+- Try using your hardware wallet on https://myetherwallet.com or other web wallet supporting your hardware wallet. If it does not work there as well, it is probably a generic issue not related to AdaLite and we would recommend you contacting directly the support of the vendor of your hardware wallet.
 
 ### "Wallet initialization error" or stuck on "Waiting for Commands..." while connecting with my Ledger Nano S/X
 
