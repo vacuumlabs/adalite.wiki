@@ -16,4 +16,4 @@ Basically, make sure you have the latest Ledger firmware version and if you see 
 This is a temporary problem that will be solved once Ledger developers release an update that will allow us to seamlessly switch to a different communication protocol.
 
 ### "Firmware error" while signing a transaction with Trezor Model T
-- This is a known issue (https://github.com/trezor/trezor-firmware/issues/94) which stems from non-optimal processing of big transactions on the Trezor firmware for Cardano. A workaround, for now, is sending multiple transactions, involving smaller amounts of ADA which should result in smaller transactions with less inputs, processable by Trezor.
+- This is a known issue (https://github.com/trezor/trezor-firmware/issues/94) which stems from non-optimal processing of big (in terms of byte size) transactions on the Trezor firmware for Cardano. A workaround, for now, is sending multiple transactions, involving smaller amounts of ADA which should result in smaller transactions with fewer inputs, processable by Trezor.
