@@ -1,3 +1,4 @@
+## This page might be outdated due to the Shelley update!
 ## Hardware Wallets
 
 ### General troubleshooting steps you should try before contacting us
