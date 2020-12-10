@@ -103,7 +103,7 @@ For Ledger Nano S and Nano X follow this [tutorial](https://github.com/vacuumlab
 For now, we support access by a [mnemonic](#mnemonic), encrypted JSON and [hardware wallets](#hw-wallet) [Trezor model T](https://trezor.io/?offer_id=12&aff_id=1071&source=help) and Ledger Nano S and Nano X.
 
 ##### <a id="balance">Where is the wallet balance fetched from?</a>
-The balance shown is fetched from our own [Cardano blockchain explorer](https://cardanoexplorer.com/) [fork](https://github.com/vacuumlabs/adalite-sl), hosted at https://explorer.adalite.io. The communication with the blockchain explorer does not involve the exchange of any sensitive data (i.e. private keys), therefore it is safe.
+The balance shown is fetched from our own [backend service](https://github.com/vacuumlabs/adalite-backend-service), hosted at https://explorer2.adalite.io. The communication with the blockchain explorer does not involve the exchange of any sensitive data (i.e. private keys), therefore it is safe.
 
 ##### <a id="10-addresses">Why do I see only 10 receive addresses?</a>
 
