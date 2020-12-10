@@ -59,7 +59,7 @@ We use the same mnemonics and address/keypairs derivation scheme as [Deadalus](h
 - Use a hardware wallet. We currently support [Trezor Model T](https://trezor.io/?offer_id=12&aff_id=1071&source=help) and [Ledger Nano S and Nano X](https://shop.ledger.com/?r=8410116f31f3).
 
 ##### <a id="lost-mnemonic">I have forgotten or lost my mnemonic</a>
-AdaLite does not permanently store any data related to your wallet - each time you reload the page, you have to reinsert the [mnemonic](#mnemonic) - the root password to your account. If you lose it, we cannot help you with restoring it.
+AdaLite does not permanently store any data related to your wallet - each time you reload the page, you have to log in again. If you lose the credentials (mnemonic/hardware wallet), we cannot help you with restoring it.
 
 ### Hardware Wallets
 
