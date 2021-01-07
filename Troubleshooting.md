@@ -9,6 +9,9 @@
 5. If the initialization is interrupted with Windows Security Verification pop-up, ignore this and continue (or even try to move the popup away by dragging - interaction with the popup will cancel the connection with Ledger
 6. Try using your hardware wallet on https://myetherwallet.com or other web wallet supporting your hardware wallet. If it does not work there as well, it is probably a generic problem not related to AdaLite and we would recommend you contacting first the hardware wallet's vendor support (explaining that you have problems on more than one web wallet).
 
+### Trezor wallet not working properly with Brave browser
+* There are reports of Trezor not working properly with Brave browser, especially the Trezor Bridge not being recognized even though it's installed: https://community.brave.com/t/trezor-bridge-not-working/184489 What usually helps is disabling Brave Shields (click the lion icon in the right part of the navigation bar) for Adalite
+
 ### "Wallet initialization error" or stuck on "Waiting for Commands..." while connecting with my Ledger Nano S/X
 
 - If you are on a Linux system, please check that you have the proper udev rules set. To set them, we recommend you to download this repository: https://github.com/LedgerHQ/udev-rules and executing `./add_udev_rules.sh` in the downloaded folder.
