@@ -7,7 +7,7 @@
   * [development-useful-resources]
 
 [home]: https://github.com/vacuumlabs/adalite/wiki
-[faq]: https://github.com/myproject/wiki/Technical-documentation
+[faq]: https://github.com/myproject/wiki/AdaLite-FAQ
 [ledger-nano]: https://github.com/vacuumlabs/adalite/wiki/How-to-use-Ledger-Nano-S-and-Nano-X-with-AdaLite
 [troubleshooting]: https://github.com/vacuumlabs/adalite/wiki/Troubleshooting
 [development-useful-resources]: https://github.com/vacuumlabs/adalite/wiki/Useful-resources
