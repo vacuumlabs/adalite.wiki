@@ -4,7 +4,8 @@
 * [Ledger Nano Manual][ledger-nano]
 * [General troubleshooting][troubleshooting]
 * Development
-  * [development-useful-resources]
+  * [Useful resources][development-useful-resources]
+  * [Tech specs (internal)][https://drive.google.com/drive/u/0/folders/1NpNhHvAyXpPyowPJCDOHwn0ghoohWxPk]
 
 [home]: https://github.com/vacuumlabs/adalite/wiki
 [faq]: https://github.com/vacuumlabs/adalite/wiki/AdaLite-FAQ
