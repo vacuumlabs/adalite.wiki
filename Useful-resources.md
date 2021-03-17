@@ -4,7 +4,7 @@ Knowledge base with relevant resources for Adalite/Cardano development
 
 ## Cardano ledger specs
 * Link: https://hydra.iohk.io/job/Cardano/cardano-ledger-specs/shelleyLedgerSpec/latest/download-by-type/doc-pdf/ledger-spec
-* Description: Those are the formal specs of the Cardano blockchain where stuff like addresses, rules, and logic behind staking is explained
+* Description: Formal specs of the Cardano blockchain where the logic of the Cardano blockchain and its core concepts are defined
 
 ## Cardano Improvement Proposals
 * Link: https://github.com/cardano-foundation/CIPs
