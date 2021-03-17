@@ -36,7 +36,7 @@ Description: genesis block of Cardano containing the current parameters of the b
 Link: https://github.com/input-output-hk/cardano-db-sync
 Description: Service used by Adalite's backend service to index the Cardano blockchain into a Postgres database which then can be used to serve data to Adalite's frontend
 
-## Stakepool operation docs
+## Stakepool operator docs
 Link: https://docs.cardano.org/projects/cardano-node/en/latest/stake-pool-operations/getConfigFiles_AND_Connect.html
 Description: Docs explaining how to operate a Cardano stake pool using cardano-cli tool
 
