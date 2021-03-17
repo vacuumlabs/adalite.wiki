@@ -76,3 +76,9 @@ Knowledge base with relevant resources for Adalite/Cardano development
 ## cardano-crypto.js
 * Link: https://github.com/vacuumlabs/cardano-crypto.js
 * Description: JS library with the lowest-level Cardano primitives. Used by Adalite to derive keys, addresses, sign/serialize transactions, etc.
+
+# Internal
+
+## HW wallets tech specs
+* Link: https://drive.google.com/drive/u/0/folders/1HMWMxoFdFqkNIwb0EH1lf5_1bEcG0hu2
+* Description: Tech specs of projects related to Cardano hardware wallet support
