@@ -6,7 +6,7 @@ Knowledge base with relevant resources for Adalite/Cardano development
 * Link: https://hydra.iohk.io/job/Cardano/cardano-ledger-specs/shelleyLedgerSpec/latest/download-by-type/doc-pdf/ledger-spec
 * Description: Those are the formal specs of the Cardano blockchain where stuff like addresses, rules, and logic behind staking is explained
 
-## Cardano Improvement proposals
+## Cardano Improvement Proposals
 * Link: https://github.com/cardano-foundation/CIPs
 * Description: Cardano Improvement Proposals (CIPs) describe standards, processes; or provide general guidelines or information to the Cardano Community.
 
