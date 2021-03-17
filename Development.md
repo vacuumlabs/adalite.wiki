@@ -1,1 +1,0 @@
-Knowledge base with relevant resources for Adalite/Cardano development
