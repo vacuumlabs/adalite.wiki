@@ -63,7 +63,9 @@ Knowledge base with relevant resources for Adalite/Cardano development
 * Link: https://github.com/trezor/connect
 * Description: Trezor javascript library to interact with the Trezor device, Vacuumlabs fork hosted at https://github.com/vacuumlabs/connect
 
-## cardano-hw-cli
+## Hardware wallets CLI for Cardano
+
+### cardano-hw-cli
 * Link: https://github.com/vacuumlabs/cardano-hw-cli
 * Description: CLI tool aiming to replicate offical [cardano-cli](https://docs.cardano.org/projects/cardano-node/en/latest/getting-started/cli.html) able to interact with hardware wallets (e.g. to retrieve public keys, transaction signatures)
 
