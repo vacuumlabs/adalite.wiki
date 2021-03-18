@@ -113,4 +113,4 @@ Knowledge base with relevant resources for Adalite/Cardano development
 * Link: https://github.com/input-output-hk/daedalus
 
 ### Wallet backend
-* https://github.com/input-output-hk/cardano-wallet
+* Link: https://github.com/input-output-hk/cardano-wallet
