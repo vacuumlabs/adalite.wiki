@@ -79,6 +79,11 @@ Knowledge base with relevant resources for Adalite/Cardano development
 * Link: https://github.com/vacuumlabs/cardano-crypto.js
 * Description: JS library with the lowest-level Cardano primitives. Used by Adalite to derive keys, addresses, sign/serialize transactions, etc.
 
+## staging/testnet environments
+* https://adalite-staging.herokuapp.com -> staging bound to develop branch
+* https://testnet.adalite.io/ -> testnet deployment of Adalite
+* https://adalite-staging-testnet.herokuapp.com
+
 # Block explorers
 
 ## Mainnet
