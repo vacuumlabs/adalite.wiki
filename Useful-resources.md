@@ -78,3 +78,39 @@ Knowledge base with relevant resources for Adalite/Cardano development
 ## cardano-crypto.js
 * Link: https://github.com/vacuumlabs/cardano-crypto.js
 * Description: JS library with the lowest-level Cardano primitives. Used by Adalite to derive keys, addresses, sign/serialize transactions, etc.
+
+# Block explorers
+
+## Mainnet
+* https://cardanoscan.io
+* https://explorer.cardano.org
+* https://adapools.org - focused on Cardano stake pools
+
+## Testnets
+* https://explorer.cardano-testnet.iohkdev.io
+
+
+# Other wallets
+
+## Yoroi
+
+### Browser add-onn
+* Link: https://github.com/Emurgo/yoroi-frontend/
+
+### Backend
+* Link: https://github.com/Emurgo/yoroi-graphql-migration-backend
+
+### Mobile app
+* Link: https://github.com/Emurgo/yoroi-mobile
+
+### cardano-serialization-lib
+* Link: https://github.com/Emurgo/cardano-serialization-lib
+* Description: Yoroi's version of cardano-crypto.js. It's library for serialization & deserialization of data structures used in Cardano's Haskell implementation of Shelley along with useful utility functions.
+
+## Daedalus
+
+### Frontend
+* Link: https://github.com/input-output-hk/daedalus
+
+### Wallet backend
+* https://github.com/input-output-hk/cardano-wallet
