@@ -3,10 +3,11 @@
 ### General troubleshooting steps you should try before contacting us
 1. Disable all ad-blockers on AdaLite
 2. Update you Trezor/Ledger firmware and Ledger apps to the latest versions
-3. make sure no other app (e.g. Ledger Live for Ledger)/website (e.g. trezor.io wallet for Trezor) is interacting with your hardware wallet.
-4. Try to initialize Ledger on AdaLite both in Chrome and Firefox browsers in Incognito(Chrome)/Private(Firefox) mode
-5. If the initialization is interrupted with Windows Security Verification pop-up, ignore this and continue (or even try to move the popup away by dragging - interaction with the popup will cancel the connection with Ledger
-6. Try using your hardware wallet on https://myetherwallet.com or another web wallet supporting your hardware wallet. If it does not work there as well, it is probably a generic problem not related to AdaLite and we would recommend you contacting first the hardware wallet's vendor support (explaining that you have problems on more than one web wallet).
+3. Update your browser to the latest version
+4. make sure no other app (e.g. Ledger Live for Ledger)/website (e.g. trezor.io wallet for Trezor) is interacting with your hardware wallet.
+5. Try to initialize Ledger on AdaLite both in Chrome and Firefox browsers in Incognito(Chrome)/Private(Firefox) mode
+6. If the initialization is interrupted with Windows Security Verification pop-up, ignore this and continue (or even try to move the popup away by dragging - interaction with the popup will cancel the connection with Ledger
+7. Try using your hardware wallet on https://myetherwallet.com or another web wallet supporting your hardware wallet. If it does not work there as well, it is probably a generic problem not related to AdaLite and we would recommend you contacting first the hardware wallet's vendor support (explaining that you have problems on more than one web wallet).
 
 ### Ledger
 If you are having trouble connecting or signing transactions, try connecting using the "Connect with WebUSB" functionality (the button underneath "Unlock with Ledger"). AdaLite provides a fallback option for connecting your Ledger device if the default doesn't work.
