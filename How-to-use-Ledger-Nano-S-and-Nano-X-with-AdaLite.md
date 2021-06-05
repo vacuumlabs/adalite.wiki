@@ -29,7 +29,7 @@ Follow the [instructions](https://support.ledger.com/hc/en-us/articles/360020095
 
 
 5. If a dropdown with devices appears, select Nano S (or Nano X) and click "Connect".
-![](https://user-images.githubusercontent.com/4980147/58401590-936a2900-805e-11e9-8f2a-9d1779774658.png)
+![](https://user-images.githubusercontent.com/4980147/120904789-5756ff00-c64e-11eb-8878-f5e0dd462e1c.png)
 
 6. AdaLite will show **Loading wallet data...** message and wait for inputs from the Ledger device.
 
