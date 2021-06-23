@@ -15,7 +15,7 @@
 Trezor firmware version 2.4.0 with a blank passphrase is not working properly ([passphrase prompt appears repeatedly](https://github.com/trezor/trezor-firmware/issues/1659)). This issue will be solved in the next Trezor firmware release. For now you can either:
 
 1. Disable the passphrase in https://wallet.trezor.io
-2. Confirm the blank passphrase multiple times until it finally logs in (5-8 times in most cases)
+2. Confirm the blank passphrase multiple times until it finally logs you in (5-8 times in most cases)
 3. Downgrade to Trezor firmware version 2.3.6 which doesn't have this bug
 
 #### "Firmware error" while signing a transaction with Trezor Model T
