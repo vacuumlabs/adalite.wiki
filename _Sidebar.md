@@ -1,13 +1,25 @@
 # Adalite wiki
 * [Home][home]
 * [FAQ][faq]
-* [Ledger Nano Manual][ledger-nano]
+* Ledger Nano Manual
+  * [Before you start][ledger-begin]
+  * [Accessing your wallet][ledger-login]
+  * [Verify receive address][ledger-verify]
+  * [Send ADA][ledger-send-ada]
+  * [Staking][ledger-staking]
+  * [Additional support][ledger-support]
 * [General troubleshooting][troubleshooting]
 * Development
   * [Useful resources][development-useful-resources]
 
-[home]: https://github.com/vacuumlabs/adalite/wiki
-[faq]: https://github.com/vacuumlabs/adalite/wiki/AdaLite-FAQ
-[ledger-nano]: https://github.com/vacuumlabs/adalite/wiki/How-to-use-Ledger-Nano-S-and-Nano-X-with-AdaLite
-[troubleshooting]: https://github.com/vacuumlabs/adalite/wiki/Troubleshooting
-[development-useful-resources]: https://github.com/vacuumlabs/adalite/wiki/Useful-resources
+[home]: ./Home
+[faq]: ./AdaLite-FAQ
+[troubleshooting]: ./Troubleshooting
+[development-useful-resources]: ./Useful-resources
+
+[ledger-begin]: ./Ledger-before-you-start
+[ledger-login]: ./Ledger-accessing-your-wallet
+[ledger-verify]: ./Ledger-verify-address
+[ledger-send-ada]: ./Ledger-send-ada
+[ledger-staking]: ./Ledger-staking
+[ledger-support]: ./Ledger-additional-support
