@@ -12,7 +12,7 @@
 
 ![](./images/ledger/login/1.png)
 
-4. Here click on **Unlock with Ledger** button.
+4. Here click on **Unlock with Ledger** button. Please make sure that Ledger Live is closed before clicking on this button.
 
 ![](./images/ledger/login/2.png)
 
