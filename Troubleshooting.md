@@ -16,7 +16,7 @@ Trezor firmware version 2.4.0 with a blank passphrase is not working properly ([
 
 1. Disable the passphrase in https://wallet.trezor.io
 2. Confirm the blank passphrase multiple times until it finally logs you in (5-8 times in most cases)
-3. Downgrade to Trezor firmware version 2.3.6 which doesn't have this bug
+3. [Downgrade](https://wiki.trezor.io/Firmware_downgrade) to Trezor firmware version 2.3.6 which doesn't have this bug
 
 #### "Firmware error" while signing a transaction with Trezor Model T
 - This is a known issue (https://github.com/trezor/trezor-firmware/issues/94) which stems from non-optimal processing of big (in terms of byte size) transactions on the Trezor firmware for Cardano. A workaround, for now, is sending multiple transactions, involving smaller amounts of ADA which should result in smaller transactions with fewer inputs, processable by Trezor.
