@@ -35,7 +35,7 @@ Knowledge base with relevant resources for Adalite/Cardano development
 * Description: Docs explaining how to operate a Cardano stake pool using cardano-cli tool
 
 ## Cardano Native tokens explainer
-* Link: https://developers.cardano.org/en/development-environments/native-tokens/native-tokens/
+* Link: https://docs.cardano.org/native-tokens/learn
 * Description: Tutorial for developers to understand how Cardano native tokens work
 
 # Hardware wallets
