@@ -11,6 +11,7 @@
 * [General troubleshooting][troubleshooting]
 * Development
   * [Useful resources][development-useful-resources]
+* [Known issue with missing rewards][missing-rewards]
 
 [home]: ./Home
 [faq]: ./AdaLite-FAQ
@@ -23,3 +24,4 @@
 [ledger-send-ada]: ./Ledger-send-ada
 [ledger-staking]: ./Ledger-staking
 [ledger-support]: ./Ledger-additional-support
+[missing-rewards]: ./Known-issue-with-missing-rewards
