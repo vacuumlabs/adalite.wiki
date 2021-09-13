@@ -2,8 +2,8 @@ One of the cardano components we use may be missing some of the rewards. For thi
 
 For more information on the issue, you can check these github threads:
 
-https://github.com/input-output-hk/cardano-db-sync/issues/818
-https://github.com/input-output-hk/cardano-db-sync/issues/805
-https://github.com/input-output-hk/cardano-db-sync/issues/796
-https://github.com/input-output-hk/cardano-db-sync/issues/769
-https://github.com/input-output-hk/cardano-db-sync/issues/696
+* https://github.com/input-output-hk/cardano-db-sync/issues/818
+* https://github.com/input-output-hk/cardano-db-sync/issues/805
+* https://github.com/input-output-hk/cardano-db-sync/issues/796
+* https://github.com/input-output-hk/cardano-db-sync/issues/769
+* https://github.com/input-output-hk/cardano-db-sync/issues/696
