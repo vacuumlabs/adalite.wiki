@@ -1,6 +1,6 @@
 ## I don't see my funds when I log into Adalite
 
-If you don't see the address that holds the funds, then you are most likely logged into a different wallet than you originally were and the only way to retrieve the funds is to log into the same wallet.
+If you don't see the address that holds the funds, then you are most likely logged into a different wallet than you originally were and the only way to retrieve the funds is to log into the same wallet. Also please check the "Accounts" tab to make sure that the funds aren't just on a different account within your Adalite wallet.
 
 ### I use a mnemonic to log in
 If you use a mnemonic to log in, you need to insert the same mnemonic you did back when you've seen the address.
