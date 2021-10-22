@@ -3,7 +3,7 @@
 If you don't see the address that holds the funds, then you are most likely logged into a different wallet than you originally were and the only way to retrieve the funds is to log into the same wallet.
 
 ### I use a mnemonic to log in
-If you use a mnemonic to log in, you (obviously) need to insert the same mnemonic you did back then.
+If you use a mnemonic to log in, you need to insert the same mnemonic you did back when you've seen the address.
 
 ### I use a hardware wallet to log in
 If you are using a hardware wallet, either the wallet was reset to a different mnemonic meanwhile, or you are may using a passphrase - you need to make sure that you are using the same mnemonic and passphrase to log in.
