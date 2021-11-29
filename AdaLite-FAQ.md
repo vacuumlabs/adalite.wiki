@@ -14,7 +14,7 @@ AdaLite is not created by Cardano Foundation, Emurgo, or IOHK. The official Card
 - **[Hardware Wallets](#hardware-wallets)**
   - [What hardware wallets does AdaLite support?](#hw-wallets-support)
   - [Why hardware wallets are worth it?](#why-hw-wallets)
-  - [How to use AdaLite with Trezor/Ledger?](#how-to-use-with-trezor)
+  - [How to use AdaLite with Trezor/Ledger/BitBox02 hardware wallets?](#how-to-use-with-trezor)
 
 - **[Compatibility With Other Wallets](#compatibility-with-other-wallets)**
   - [Can I use my AdaLite wallet in Daedalus?](#daedalus-export)
@@ -69,10 +69,11 @@ AdaLite currently supports [Trezor model T](https://trezor.io/?offer_id=12&aff_i
 ##### <a id="why-hw-wallets">Why hardware wallets are worth it?</a>
 Computers might be vulnerable to attacks on program and operating system level. Thus the best security for your private key/passphrase is to store it where no one can steal it from. Dedicated hardware wallets - vaults e.g. [Trezor](https://trezor.io/?offer_id=12&aff_id=1071&source=help) or [Ledger](https://www.ledger.com?r=8410116f31f3) are better since the private key never leaves the device when signing transactions.
 
-#### <a id="how-to-use-with-trezor">How to use AdaLite with Trezor/Ledger?</a>
-
-[Link to Trezor tutorial](https://wiki.trezor.io/Cardano_(ADA)).
-[Link to Ledger tutorial](https://github.com/vacuumlabs/adalite/wiki/How-to-use-Ledger-Nano-S-and-Nano-X-with-AdaLite)
+#### <a id="how-to-use-with-trezor">How to use AdaLite with Trezor/Ledger/BitBox02 hardware wallets?</a>
+Here are links to the respective tutorials:
+* [Trezor](https://wiki.trezor.io/Cardano_(ADA)).
+* [Ledger](https://github.com/vacuumlabs/adalite/wiki/How-to-use-Ledger-Nano-S-and-Nano-X-with-AdaLite)
+* [BitBox02](https://shiftcrypto.support/help/en-us/35-adalite-cardano/176-adalite-guide)
 
 ### Compatibility With Other Wallets
 
