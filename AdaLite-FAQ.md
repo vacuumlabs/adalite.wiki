@@ -71,7 +71,7 @@ Computers might be vulnerable to attacks on program and operating system level. 
 
 #### <a id="how-to-use-with-trezor">How to use AdaLite with Trezor/Ledger/BitBox02 hardware wallets?</a>
 Here are links to the respective tutorials:
-* [Trezor](https://wiki.trezor.io/Cardano_(ADA)).
+* [Trezor](https://wiki.trezor.io/Cardano_(ADA))
 * [Ledger](https://github.com/vacuumlabs/adalite/wiki/How-to-use-Ledger-Nano-S-and-Nano-X-with-AdaLite)
 * [BitBox02](https://shiftcrypto.support/help/en-us/35-adalite-cardano/176-adalite-guide)
 
