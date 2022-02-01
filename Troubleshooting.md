@@ -1,9 +1,9 @@
 ## My transaction has been pending for a long time – what should I do?
 
-###Problem:
+### Problem:
 When I submit a transaction (e.g. sending ADA or a token, delegating to a stake pool, or withdrawing staking rewards), it says ‘Transaction pending’ but, even after a long time, this message doesn’t change and I don’t know if my transaction has been submitted. What should I do?
 
-###Solution:
+### Solution:
 When the blockchain is extremely busy, transactions can be pending for much longer than expected. This is because, on a busy blockchain, transactions may need to wait in something called a ‘mempool’ for much longer than normal while they wait to be added to a block.
 
 Fortunately, almost all transactions are eventually submitted successfully, though it can take up to 1 hour for the transaction to appear on a blockchain explorer or in your wallet’s transaction history (viewable on the Send tab) or your staking/rewards history (viewable on the Staking tab). If an hour has passed and the transaction wasn't submitted yet, it is set to expire by Adalite and won't appear afterwards.
