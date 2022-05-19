@@ -1,5 +1,5 @@
 # Before you start
-* Though the guide contains only images and mentions of Ledger Nano S, for Nano X the setup should basically be the same. Though Nano X supports Bluetooth, AdaLite currently supports Nano X only in USB mode.
+* Though the guide contains only images and mentions of Ledger Nano S, for Nano S Plus/X the setup should basically be the same. Though Nano X supports Bluetooth, AdaLite currently supports Nano X only in USB mode.
 * In order to store your ADA on the Ledger Nano S or Nano X device, you will need the following:
 * An [initialized](https://support.ledgerwallet.com/hc/en-us/articles/360000613793) Ledger Nano S/X with the [latest](https://support.ledgerwallet.com/hc/en-us/articles/360002731113) firmware installed
 * Ledger Live [installed and ready to use](https://support.ledger.com/hc/en-us/articles/360006395233)
